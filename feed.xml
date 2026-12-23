@@ -5,7 +5,7 @@
     <link>https://susssed.github.io/zpd-podcast-feed/</link>
     <language>zh-cn</language>
     <description>基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</description>
-    <lastBuildDate>Wed, 23 Dec 2026 23:16:07 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:59:52 +0800</lastBuildDate>
     <atom:link href="https://susssed.github.io/zpd-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>sukar</itunes:author>
     <itunes:subtitle>在最近发展区，每天向前多想一步</itunes:subtitle>
@@ -26,10 +26,54 @@
       <itunes:category text="Self-Improvement" />
     </itunes:category>
     <item>
+      <title>EP002｜为什么把活交给 AI 或助手，你反而更累、更怕出大错？（自动化悖论）</title>
+      <description>把初稿交给 AI 几分钟写完、开车打开辅助驾驶、出门全程开导航——明明最累最重复的 90% 都被机器接管了，为什么真轮到你审核签字或者突然接管方向盘时，反而觉得心里发毛、比全程自己干还耗神？
+
+这一期我们只讲透一个 40 多年前就写好的规律——自动化悖论（Ironies of Automation），零公式、全靠真实画面聊明白：
+- 为什么工具平时越靠谱、前 20 次都对，你在第 21 次就越容易沦为只点“同意”的橡皮图章？
+- 天天用导航为什么会让人“掉出回路”？以前觉得繁琐的中间过程，到底在帮你练什么？
+- 2009 年法航 447 航班的 4 分钟悲剧，为什么逼着全球民航规定飞行员必须定期“手动降落”？
+- 日常用 AI 和带团队时，哪 3 个极简动作能让你稳稳站在自动化上面，而不是被它反噬？
+
+
+核心概念卡
+- 自动化悖论（Ironies of Automation）：系统越自动化，人剩下的常规操作越少，但留给人的极端异常判断反而越难；与此同时，人因为长期不练手，救火能力也在悄悄退化。
+- 掉出回路（Out-of-the-loop）：跳过了中间的推导和执行过程，导致大脑失去了对全局状态的实时感知和“手感”。
+
+
+听后思考
+回想最近一周，有没有哪件事交给 AI 或别人做，表面上省了时间，最后审核时反而心里没底？在你的核心工作里，哪一环是必须定期保留“手动降落手感”的？</description>
+      <itunes:summary>把初稿交给 AI 几分钟写完、开车打开辅助驾驶、出门全程开导航——明明最累最重复的 90% 都被机器接管了，为什么真轮到你审核签字或者突然接管方向盘时，反而觉得心里发毛、比全程自己干还耗神？
+
+这一期我们只讲透一个 40 多年前就写好的规律——自动化悖论（Ironies of Automation），零公式、全靠真实画面聊明白：
+- 为什么工具平时越靠谱、前 20 次都对，你在第 21 次就越容易沦为只点“同意”的橡皮图章？
+- 天天用导航为什么会让人“掉出回路”？以前觉得繁琐的中间过程，到底在帮你练什么？
+- 2009 年法航 447 航班的 4 分钟悲剧，为什么逼着全球民航规定飞行员必须定期“手动降落”？
+- 日常用 AI 和带团队时，哪 3 个极简动作能让你稳稳站在自动化上面，而不是被它反噬？
+
+
+核心概念卡
+- 自动化悖论（Ironies of Automation）：系统越自动化，人剩下的常规操作越少，但留给人的极端异常判断反而越难；与此同时，人因为长期不练手，救火能力也在悄悄退化。
+- 掉出回路（Out-of-the-loop）：跳过了中间的推导和执行过程，导致大脑失去了对全局状态的实时感知和“手感”。
+
+
+听后思考
+回想最近一周，有没有哪件事交给 AI 或别人做，表面上省了时间，最后审核时反而心里没底？在你的核心工作里，哪一环是必须定期保留“手动降落手感”的？</itunes:summary>
+      <itunes:author>sukar</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>17:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>2</itunes:episode>
+      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
+      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep002/EP002.mp3" length="17239699" type="audio/mpeg" />
+      <guid isPermaLink="false">zpd-podcast-ep002</guid>
+      <pubDate>Thu, 24 Dec 2026 06:59:52 +0800</pubDate>
+    </item>
+    <item>
       <title>EP001｜为什么把规则写得越严，有时反而招来最差的对手？（机制设计与激励相容）</title>
       <description>遇到漏洞把合同写得更严、把违约金定得更高、把考勤管得更死——为什么很多时候结果恰恰相反，最靠谱的合作伙伴和员工先走了，留下的反而是最不怕违约的“表演型选手”？
 
-这一期我们借助维果茨基「最近发展区」的跨学科视角，从商事博弈跨进诺贝尔经济学奖级的机制设计（Mechanism Design）与演化生物学：
+这一期我们借助维果茨基「最近发展区」的跨学科视角，从商事博弈跨进诺贝尔经济学奖级的**机制设计（Mechanism Design）**与**演化生物学**：
 - 18 世纪英国押运囚犯，为什么只改了合同里一句话，就把死亡率从 30%+ 压到 1% 以下？
 - 维克里「第二价格密封拍卖」为什么看似少收钱，却用数学逼着每个精明对手老实报出真实底价？
 - 商事僵局里的“德州枪战条款”为什么像分蛋糕一样优雅，又在什么条件下会瞬间失效？
@@ -37,16 +81,16 @@
 
 
 核心概念卡
-- 激励相容（Incentive Compatibility）：不靠道德约束，让自利的参与者为了自身利益最大化，主动做出符合整体目标的选择。
-- 逆向选择（Adverse Selection）：规则或定价把优质方劝退，留下的全是高风险对手。
-- 筛选机制（Screening）与障碍原理（Handicap Principle）：用“好人低成本可跨过、坏人装不起”的门槛替代纸面廉价威慑。
+- **激励相容（Incentive Compatibility）**：不靠道德约束，让自利的参与者为了自身利益最大化，主动做出符合整体目标的选择。
+- **逆向选择（Adverse Selection）**：规则或定价把优质方劝退，留下的全是高风险对手。
+- **筛选机制（Screening）与障碍原理（Handicap Principle）**：用“好人低成本可跨过、坏人装不起”的门槛替代纸面廉价威慑。
 
 
 听后思考
 回看你最近经手的一份规则或合作安排：它是在挡住坏人，还是在无意中把好人劝退了？有没有办法把它改写成一个“按活人下船付费”的结构？</description>
       <itunes:summary>遇到漏洞把合同写得更严、把违约金定得更高、把考勤管得更死——为什么很多时候结果恰恰相反，最靠谱的合作伙伴和员工先走了，留下的反而是最不怕违约的“表演型选手”？
 
-这一期我们借助维果茨基「最近发展区」的跨学科视角，从商事博弈跨进诺贝尔经济学奖级的机制设计（Mechanism Design）与演化生物学：
+这一期我们借助维果茨基「最近发展区」的跨学科视角，从商事博弈跨进诺贝尔经济学奖级的**机制设计（Mechanism Design）**与**演化生物学**：
 - 18 世纪英国押运囚犯，为什么只改了合同里一句话，就把死亡率从 30%+ 压到 1% 以下？
 - 维克里「第二价格密封拍卖」为什么看似少收钱，却用数学逼着每个精明对手老实报出真实底价？
 - 商事僵局里的“德州枪战条款”为什么像分蛋糕一样优雅，又在什么条件下会瞬间失效？
@@ -54,9 +98,9 @@
 
 
 核心概念卡
-- 激励相容（Incentive Compatibility）：不靠道德约束，让自利的参与者为了自身利益最大化，主动做出符合整体目标的选择。
-- 逆向选择（Adverse Selection）：规则或定价把优质方劝退，留下的全是高风险对手。
-- 筛选机制（Screening）与障碍原理（Handicap Principle）：用“好人低成本可跨过、坏人装不起”的门槛替代纸面廉价威慑。
+- **激励相容（Incentive Compatibility）**：不靠道德约束，让自利的参与者为了自身利益最大化，主动做出符合整体目标的选择。
+- **逆向选择（Adverse Selection）**：规则或定价把优质方劝退，留下的全是高风险对手。
+- **筛选机制（Screening）与障碍原理（Handicap Principle）**：用“好人低成本可跨过、坏人装不起”的门槛替代纸面廉价威慑。
 
 
 听后思考
