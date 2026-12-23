@@ -5,7 +5,7 @@
     <link>https://susssed.github.io/zpd-podcast-feed/</link>
     <language>zh-cn</language>
     <description>基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</description>
-    <lastBuildDate>Thu, 24 Dec 2026 06:59:52 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:28:33 +0800</lastBuildDate>
     <atom:link href="https://susssed.github.io/zpd-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>sukar</itunes:author>
     <itunes:subtitle>在最近发展区，每天向前多想一步</itunes:subtitle>
@@ -25,6 +25,48 @@
     <itunes:category text="Education">
       <itunes:category text="Self-Improvement" />
     </itunes:category>
+    <item>
+      <title>EP003｜为什么看别人踩坑一眼看穿，轮到自己拍板却总翻车？（局外人视角）</title>
+      <description>听朋友聊开店、聊装修、聊新项目预算时，你两分钟就能一眼看出他过于乐观；可一旦轮到自己定排期、接复杂项目，明明把每一步都拆得严丝合缝，最后却照样超期翻车。
+
+明明是同一个脑子，为什么换个座位，预判准度就断崖式下跌？
+
+这期我们只讲透一个极其反直觉却超级好用的决策工具——卡尼曼提出的「内部视角 vs. 局外人视角」。从卡尼曼本人编教材从 2 年拖到 8 年的亲身打脸，到预算从 700 万澳元一路飙到 1.02 亿澳元的悉尼歌剧院，拆穿大脑“把计划拆得越细、越容易忽略未知意外”的陷阱，并带走 3 个明天就能用上的冷静校准动作。
+
+本期金句
+- 「内部视角用来做“执行拆解”，局外人视角才配用来做“成败与耗时预测”。」
+- 「单个意外不可预测，但“复杂项目必有意外”本身，恰恰是最稳定的统计学常态。」
+
+核验参考来源
+- Lovallo &amp; Kahneman (2003), *Delusions of Success*, Harvard Business Review
+- Bent Flyvbjerg (2006), *From Nobel Prize to Project Management: Getting Risks Right*, arXiv:1302.3642
+- Buehler, Griffin &amp; Ross (1994), *Exploring the "Planning Fallacy"*, JPSP (DOI: 10.1037/0022-3514.67.3.366)
+- Sydney Opera House Official History (*Our Story*)</description>
+      <itunes:summary>听朋友聊开店、聊装修、聊新项目预算时，你两分钟就能一眼看出他过于乐观；可一旦轮到自己定排期、接复杂项目，明明把每一步都拆得严丝合缝，最后却照样超期翻车。
+
+明明是同一个脑子，为什么换个座位，预判准度就断崖式下跌？
+
+这期我们只讲透一个极其反直觉却超级好用的决策工具——卡尼曼提出的「内部视角 vs. 局外人视角」。从卡尼曼本人编教材从 2 年拖到 8 年的亲身打脸，到预算从 700 万澳元一路飙到 1.02 亿澳元的悉尼歌剧院，拆穿大脑“把计划拆得越细、越容易忽略未知意外”的陷阱，并带走 3 个明天就能用上的冷静校准动作。
+
+本期金句
+- 「内部视角用来做“执行拆解”，局外人视角才配用来做“成败与耗时预测”。」
+- 「单个意外不可预测，但“复杂项目必有意外”本身，恰恰是最稳定的统计学常态。」
+
+核验参考来源
+- Lovallo &amp; Kahneman (2003), *Delusions of Success*, Harvard Business Review
+- Bent Flyvbjerg (2006), *From Nobel Prize to Project Management: Getting Risks Right*, arXiv:1302.3642
+- Buehler, Griffin &amp; Ross (1994), *Exploring the "Planning Fallacy"*, JPSP (DOI: 10.1037/0022-3514.67.3.366)
+- Sydney Opera House Official History (*Our Story*)</itunes:summary>
+      <itunes:author>sukar</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>20:44</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>3</itunes:episode>
+      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
+      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep003/EP003.mp3" length="19906279" type="audio/mpeg" />
+      <guid isPermaLink="false">zpd-podcast-ep003</guid>
+      <pubDate>Thu, 24 Dec 2026 07:28:33 +0800</pubDate>
+    </item>
     <item>
       <title>EP002｜为什么把活交给 AI 或助手，你反而更累、更怕出大错？（自动化悖论）</title>
       <description>把初稿交给 AI 几分钟写完、开车打开辅助驾驶、出门全程开导航——明明最累最重复的 90% 都被机器接管了，为什么真轮到你审核签字或者突然接管方向盘时，反而觉得心里发毛、比全程自己干还耗神？

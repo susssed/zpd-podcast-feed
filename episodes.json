@@ -22,5 +22,17 @@
     "guid": "zpd-podcast-ep002",
     "pub_date_iso": "2026-12-24T06:59:52.317939+08:00",
     "pub_date_rfc2822": "Thu, 24 Dec 2026 06:59:52 +0800"
+  },
+  {
+    "episode": "EP003",
+    "episode_num": 3,
+    "title": "EP003｜为什么看别人踩坑一眼看穿，轮到自己拍板却总翻车？（局外人视角）",
+    "description": "听朋友聊开店、聊装修、聊新项目预算时，你两分钟就能一眼看出他过于乐观；可一旦轮到自己定排期、接复杂项目，明明把每一步都拆得严丝合缝，最后却照样超期翻车。\n\n明明是同一个脑子，为什么换个座位，预判准度就断崖式下跌？\n\n这期我们只讲透一个极其反直觉却超级好用的决策工具——卡尼曼提出的「内部视角 vs. 局外人视角」。从卡尼曼本人编教材从 2 年拖到 8 年的亲身打脸，到预算从 700 万澳元一路飙到 1.02 亿澳元的悉尼歌剧院，拆穿大脑“把计划拆得越细、越容易忽略未知意外”的陷阱，并带走 3 个明天就能用上的冷静校准动作。\n\n本期金句\n- 「内部视角用来做“执行拆解”，局外人视角才配用来做“成败与耗时预测”。」\n- 「单个意外不可预测，但“复杂项目必有意外”本身，恰恰是最稳定的统计学常态。」\n\n核验参考来源\n- Lovallo & Kahneman (2003), *Delusions of Success*, Harvard Business Review\n- Bent Flyvbjerg (2006), *From Nobel Prize to Project Management: Getting Risks Right*, arXiv:1302.3642\n- Buehler, Griffin & Ross (1994), *Exploring the \"Planning Fallacy\"*, JPSP (DOI: 10.1037/0022-3514.67.3.366)\n- Sydney Opera House Official History (*Our Story*)",
+    "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep003/EP003.mp3",
+    "duration_sec": 1244,
+    "size_bytes": 19906279,
+    "guid": "zpd-podcast-ep003",
+    "pub_date_iso": "2026-12-24T07:28:33.336610+08:00",
+    "pub_date_rfc2822": "Thu, 24 Dec 2026 07:28:33 +0800"
   }
 ]
