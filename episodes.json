@@ -34,5 +34,17 @@
     "guid": "zpd-podcast-ep003",
     "pub_date_iso": "2026-12-24T07:28:33.336610+08:00",
     "pub_date_rfc2822": "Thu, 24 Dec 2026 07:28:33 +0800"
+  },
+  {
+    "episode": "EP004",
+    "episode_num": 4,
+    "title": "EP004｜为什么多修一条捷径、多加一个快车道，反而让所有人更堵？（布雷斯悖论）",
+    "description": "早高峰新修了一条“省 10 分钟的联络近路”，开通头一周爽歪歪，一个月后却把两条原本顺畅的老路一起拖进大堵车；公司好心开了个“一键加急绿色通道”，结果不到两周人人都在加急，专家被彻底淹没，全盘反而比开通道前更慢。\n\n按常识，多给一条路、多开一扇门，就算没帮上大忙，最差也该“维持原样”吧？\n\n这期我们只讲透一个极反直觉、却能立刻改写你看待流程与拥堵方式的规律——「布雷斯悖论（Braess's Paradox）」。从 1990 年纽约封闭 42 街却没等来大堵车的历史现场，到物理学家在波士顿真实路网里算出“各自抢捷径最多多浪费约 30% 时间”的震撼发现，零公式拆穿免费捷径如何吸爆共享瓶颈，并带走 3 个明天就能用上的“反捷径开关”和 1 条防教条边界。\n\n本期金句\n- 「直线思维以为多一个好选择就多一分红利——那只适用于空无一人的赛道；一旦共用会彼此拖慢的瓶颈，每个人的眼下最省事，叠在一起就会踩爆整体。」\n- 「很多团队越来越慢，不是缺通道、缺群组，而是历史攒了太多好心修出来的“免费小桥”。」\n\n核验参考来源\n- Braess, Nagurney & Wakolbinger (2005), *On a Paradox of Traffic Planning*, *Transportation Science* 39(4): 446–450 (DOI: 10.1287/trsc.1050.0127)\n- Dietrich Braess Open Access English Translation PDF (Ruhr-Universität Bochum)\n- Youn, Gastner & Jeong (2008), *The Price of Anarchy in Transportation Networks: Efficiency and Optimality Control*, *Physical Review Letters* 101(12), 128701 (arXiv:0712.1598)\n- Wikipedia: *Braess's paradox* (Stuttgart 1969, NYC 42nd Street 1990 & NYT Dec 25, 1990)",
+    "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep004/EP004.mp3",
+    "duration_sec": 1331,
+    "size_bytes": 21304770,
+    "guid": "zpd-podcast-ep004",
+    "pub_date_iso": "2026-12-25T06:23:30.153396+08:00",
+    "pub_date_rfc2822": "Fri, 25 Dec 2026 06:23:30 +0800"
   }
 ]
