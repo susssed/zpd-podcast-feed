@@ -5,7 +5,7 @@
     <link>https://susssed.github.io/zpd-podcast-feed/</link>
     <language>zh-cn</language>
     <description>基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</description>
-    <lastBuildDate>Fri, 25 Dec 2026 06:23:30 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:12:03 +0800</lastBuildDate>
     <atom:link href="https://susssed.github.io/zpd-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>sukar</itunes:author>
     <itunes:subtitle>在最近发展区，每天向前多想一步</itunes:subtitle>
@@ -25,6 +25,48 @@
     <itunes:category text="Education">
       <itunes:category text="Self-Improvement" />
     </itunes:category>
+    <item>
+      <title>EP005｜为什么越是“风平浪静、稳赚不赔”的好日子，越容易突然爆雷？（金融不稳定假说）</title>
+      <description>某个行业连续五年风平浪静、零违约，借钱的人胆子越来越大，放贷的模型也跟着放松标准；结果风向稍微转冷一点，最先倒下的往往不是平时经营稀烂的小作坊，而是前几年扩张最猛、看着最稳的明星企业。
+
+我们总习惯把崩溃怪罪给“飞来的黑天鹅”。但经济学家海曼·明斯基早在 1992 年就给出了一个刺耳得多的结论：系统根本不需要外部陨石撞击——长时间的稳定与繁荣，本身就会从内部催生脆弱。
+
+这期是难度升档 L2 后的首期实践，我们依然严守“零公式、只讲透一个规律”，带你沿着「稳健档 → 滚债档 → 悬空档」三级台阶，结合美联储官方档案里的两个震撼案例——两位诺奖得主坐镇、30:1 杠杆单月亏掉 44% 的 LTCM 险情，以及 2007–2010 年美国次贷危机里的“亏损螺旋”——彻底拆穿二阶反馈如何把好日子变成火药桶，并带走 3 个明天就能用来做现金流与供应链排查的“反稳态自检”，外加 1 条防止恐慌教条的硬边界。
+
+本期金句
+- 「外部那颗小石子只是导火索，真正把火药桶堆满的，恰恰是前面那几年风平浪静的好日子。」
+- 「决定你能不能穿过周期的，从来不是好日子持续了几年，而是地板下面垫了多厚的股权与现金流。」
+
+核验参考来源
+- Hyman P. Minsky (1992), *The Financial Instability Hypothesis*, Working Paper No. 74, Levy Economics Institute of Bard College
+- Janet L. Yellen (2009), *A Minsky Meltdown: Lessons for Central Bankers*, *FRBSF Economic Letter* 2009-15 (Federal Reserve Bank of San Francisco)
+- Michael Fleming &amp; Weiling Liu, *Near Failure of Long-Term Capital Management*, Federal Reserve History
+- John V. Duca, *Subprime Mortgage Crisis (2007–2010)*, Federal Reserve History</description>
+      <itunes:summary>某个行业连续五年风平浪静、零违约，借钱的人胆子越来越大，放贷的模型也跟着放松标准；结果风向稍微转冷一点，最先倒下的往往不是平时经营稀烂的小作坊，而是前几年扩张最猛、看着最稳的明星企业。
+
+我们总习惯把崩溃怪罪给“飞来的黑天鹅”。但经济学家海曼·明斯基早在 1992 年就给出了一个刺耳得多的结论：系统根本不需要外部陨石撞击——长时间的稳定与繁荣，本身就会从内部催生脆弱。
+
+这期是难度升档 L2 后的首期实践，我们依然严守“零公式、只讲透一个规律”，带你沿着「稳健档 → 滚债档 → 悬空档」三级台阶，结合美联储官方档案里的两个震撼案例——两位诺奖得主坐镇、30:1 杠杆单月亏掉 44% 的 LTCM 险情，以及 2007–2010 年美国次贷危机里的“亏损螺旋”——彻底拆穿二阶反馈如何把好日子变成火药桶，并带走 3 个明天就能用来做现金流与供应链排查的“反稳态自检”，外加 1 条防止恐慌教条的硬边界。
+
+本期金句
+- 「外部那颗小石子只是导火索，真正把火药桶堆满的，恰恰是前面那几年风平浪静的好日子。」
+- 「决定你能不能穿过周期的，从来不是好日子持续了几年，而是地板下面垫了多厚的股权与现金流。」
+
+核验参考来源
+- Hyman P. Minsky (1992), *The Financial Instability Hypothesis*, Working Paper No. 74, Levy Economics Institute of Bard College
+- Janet L. Yellen (2009), *A Minsky Meltdown: Lessons for Central Bankers*, *FRBSF Economic Letter* 2009-15 (Federal Reserve Bank of San Francisco)
+- Michael Fleming &amp; Weiling Liu, *Near Failure of Long-Term Capital Management*, Federal Reserve History
+- John V. Duca, *Subprime Mortgage Crisis (2007–2010)*, Federal Reserve History</itunes:summary>
+      <itunes:author>sukar</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>14:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>5</itunes:episode>
+      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
+      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep005/EP005.mp3" length="14210749" type="audio/mpeg" />
+      <guid isPermaLink="false">zpd-podcast-ep005</guid>
+      <pubDate>Sat, 26 Dec 2026 06:12:03 +0800</pubDate>
+    </item>
     <item>
       <title>EP004｜为什么多修一条捷径、多加一个快车道，反而让所有人更堵？（布雷斯悖论）</title>
       <description>早高峰新修了一条“省 10 分钟的联络近路”，开通头一周爽歪歪，一个月后却把两条原本顺畅的老路一起拖进大堵车；公司好心开了个“一键加急绿色通道”，结果不到两周人人都在加急，专家被彻底淹没，全盘反而比开通道前更慢。
