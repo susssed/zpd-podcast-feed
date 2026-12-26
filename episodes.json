@@ -58,5 +58,17 @@
     "guid": "zpd-podcast-ep005",
     "pub_date_iso": "2026-12-26T06:12:03.411869+08:00",
     "pub_date_rfc2822": "Sat, 26 Dec 2026 06:12:03 +0800"
+  },
+  {
+    "episode": "EP006",
+    "episode_num": 6,
+    "title": "EP006｜为什么你以为“早懂了”的常识，拿张白纸画因果链三十秒就卡壳？（解释深度错觉）",
+    "description": "拉链天天拉，抽水马桶天天冲。如果满分 7 分，你给自己对它们内部原理的理解打几分？可真要你关掉手机、在白纸上把滑块里牙齿咬合的因果动作一步步画出来，大多数人两行就卡壳。\n\n这不是记性差，而是认知心理学里的解释深度错觉（Illusion of Explanatory Depth）。本期我们首次跨入「认知科学与元认知学习」领域，延续 L2 进阶深度与“零公式、只讲透一个规律”的克制，带你拆解大脑的两层欺骗：个体层怎么被操作熟悉感骗过去，以及现代职场里的搜索引擎和专家知识共同体怎么把“找得到、别人懂”偷偷记到你自己名下。\n\n配合四项权威期刊实验——耶鲁 48 件日常物品打脸测试、六大争议政策“问理由 vs 拆机制”反转（连捐款意愿都下降）、搜索模式跨界膨胀实验，以及“会发光的石头”专家光环研究——带走明天开会就能用的 3 个戳泡泡动作，并守住一条防教条硬边界：成熟黑盒安心交给分工，只有遇上高赌注拍板、改规则排障与跨条件迁移时，必须掀开盖子看一眼。\n\n本期金句\n- 「开会问“你为什么觉得这方案行”，只会收获更激昂的站队；只有问“第 2 步怎么推动第 3 步”，虚高的笃定才会当场泄气。」\n- 「真正的聪明，不是消灭所有黑盒，而是清清楚楚知道哪几个黑盒你必须打开盖子看一眼。」\n\n核验参考来源\n- Leonid Rozenblit & Frank Keil (2002), *The misunderstood limits of folk science: An illusion of explanatory depth*, *Cognitive Science*, 26(5), 521–562 (PMC3062901)\n- Philip M. Fernbach, Todd Rogers, Craig R. Fox & Steven A. Sloman (2013), *Political extremism is supported by an illusion of understanding*, *Psychological Science*, 24(6), 939–946 (PMID 23620547)\n- Matthew Fisher, Mariel K. Goddu & Frank C. Keil (2015), *Searching for explanations: How the Internet inflates estimates of internal knowledge*, *Journal of Experimental Psychology: General*, 144(3), 674–687 (PMID 25822461)\n- Steven A. Sloman & Nathaniel Rabb (2016), *Your understanding is my understanding: Evidence for a community of knowledge*, *Psychological Science*, 27(11), 1451–1460 (PMID 27670662)",
+    "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep006/EP006.mp3",
+    "duration_sec": 701,
+    "size_bytes": 11222341,
+    "guid": "zpd-podcast-ep006",
+    "pub_date_iso": "2026-12-27T06:15:16.047172+08:00",
+    "pub_date_rfc2822": "Sun, 27 Dec 2026 06:15:16 +0800"
   }
 ]
