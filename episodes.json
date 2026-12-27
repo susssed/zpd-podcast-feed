@@ -70,5 +70,17 @@
     "guid": "zpd-podcast-ep006",
     "pub_date_iso": "2026-12-27T06:15:16.047172+08:00",
     "pub_date_rfc2822": "Sun, 27 Dec 2026 06:15:16 +0800"
+  },
+  {
+    "episode": "EP007",
+    "episode_num": 7,
+    "title": "EP007｜为什么更省钱的“熟人信用网”，最后反而输给了笨重昂贵的冷冰冰合同？",
+    "description": "十来年交情的老乡圈，微信说一声就能调走几十万的货，谁敢赖账全行当拉黑——零律师费、零扯皮、回款飞快；另一种老板跟亲兄弟也要白纸黑字落款、公证留痕，又慢又贵还见外。直觉里谁赢？\n\n本期是「商业史、制度演进与科学哲学」领域的首次登场（7 大前沿领域首轮拼图完整收官！），延续 L2 进阶深度与“零公式、只讲透 1 个规律”的克制，带你穿越回公元 11–12 世纪的地中海，拆解信任的规模天花板。\n\n一边是把开罗藏经库商函写满 80%、靠多边声誉惩罚把代理人管得服服帖帖的马格里布犹太商人（怕起疑心竟主动摊分胡椒高价利润！）；一边是没有紧密连坐网、只好早早把交易刻进公证册的热那亚商人——短短三十年里，热那亚远程贸易参与者中有 33%（450/1,363） 已经是外地陌生人。更硬核的是，我们没有停在“非黑即白的爽文寓言”，而是完整还原了剑桥学者 Edwards & Ogilvie 与斯坦福学者 Greif 长达数年的顶级学术交锋：究竟是“零法庭 vs 零声誉”，还是主力承重墙的比重之差？最后划清一条实用硬边界，帮你看清什么时候该死守热乎乎的熟人信用，什么时候必须咬牙交那笔“冷冰冰规则”的学费。\n\n本期金句\n- 「关系型声誉网卖的是“低启动成本”，代价是“硬规模上限”；非人格化制度收的是“高启动学费”，买的是“无边界扩圈权”。」\n- 「任何把历史切分成非黑即白的伟大寓言，听完都要多问一句：真实证据支持的，是“主力承重墙的比重之差”，还是被夸张成了“绝对排斥”？」\n\n核验参考来源\n- Avner Greif (2012), *The Maghribi Traders: A Reappraisal?*, *The Economic History Review*, 65(2), 445–469\n- Jeremy Edwards & Sheilagh Ogilvie (2008 / 2012), *Contract Enforcement, Institutions and Social Capital: the Maghribi Traders Reappraised*, CESifo Working Paper No. 2254（正式版刊于 *The Economic History Review*, 65(2), 421–444, 2012）\n- Avner Greif (1993), *Contract Enforceability and Economic Institutions in Early Trade: the Maghribi Traders' Coalition*, *American Economic Review*, 83(3), 525–548\n- Avner Greif (1994), *Cultural Beliefs and the Organization of Society: A Historical and Theoretical Reflection on Collectivist and Individualist Societies*, *Journal of Political Economy*, 102(5), 912–950",
+    "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep007/EP007.mp3",
+    "duration_sec": 800,
+    "size_bytes": 12803480,
+    "guid": "zpd-podcast-ep007",
+    "pub_date_iso": "2026-12-28T06:13:26.421135+08:00",
+    "pub_date_rfc2822": "Mon, 28 Dec 2026 06:13:26 +0800"
   }
 ]
