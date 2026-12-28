@@ -5,7 +5,7 @@
     <link>https://susssed.github.io/zpd-podcast-feed/</link>
     <language>zh-cn</language>
     <description>基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</description>
-    <lastBuildDate>Mon, 28 Dec 2026 06:13:26 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:02:00 +0800</lastBuildDate>
     <atom:link href="https://susssed.github.io/zpd-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>sukar</itunes:author>
     <itunes:subtitle>在最近发展区，每天向前多想一步</itunes:subtitle>
@@ -25,6 +25,42 @@
     <itunes:category text="Education">
       <itunes:category text="Self-Improvement" />
     </itunes:category>
+    <item>
+      <title>【V3对照A·老友深聊】EP007｜纽约钻石商靠握手成交，熟人信用网真输给冷合同了吗？（deep-dive长版）</title>
+      <description>本集是 EP007 的 V3 改造试听版 A（NotebookLM `deep-dive + long`，19:13），用于与原版 EP007（13:20）及对照版 B（`debate + long`，14:06）进行同题盲听对比。
+
+本次 V3 改造做了四处核心调整：
+1. 取消提纲式源稿与 900 字必考清单指令，改为纯中文双源分喂（一手史料档案 + 强反例拆台包），不直灌英文 PDF 以切断翻译腔；
+2. 固定“一线实操/怀疑派 vs 底层机制/历史侦探”老友搭档，冷开场直奔现实反例，严禁 AI 捧哏和“明天开会三招”式收尾；
+3. 增补芝加哥大学法学院 Lisa Bernstein（1992）关于纽约钻石交易所（NYDDC）的一手研究——在曼哈顿 47 街，2,000 名钻石商做数百万美元生意竟靠握手和一句“Mazel u'broche”成交，靠内部仲裁和交易大厅“耻辱墙”全球封杀，集体躲着美国法院走；
+4. 聚焦聊透“熟人圈自证清白税”“剑桥学者 vs 格雷夫正面互撕”以及“企业拆人情换制度的死亡谷”，允许保留真实分歧。
+
+核验参考来源
+- Lisa Bernstein (1992), *Opting Out of the Legal System: Extralegal Contractual Relations in the Diamond Industry*, *Journal of Legal Studies*, 21(1), 115–157
+- Avner Greif (2012), *The Maghribi Traders: A Reappraisal?*, *The Economic History Review*, 65(2), 445–469
+- Jeremy Edwards &amp; Sheilagh Ogilvie (2008 / 2012), *Contract Enforcement, Institutions and Social Capital: the Maghribi Traders Reappraised*, CESifo Working Paper No. 2254</description>
+      <itunes:summary>本集是 EP007 的 V3 改造试听版 A（NotebookLM `deep-dive + long`，19:13），用于与原版 EP007（13:20）及对照版 B（`debate + long`，14:06）进行同题盲听对比。
+
+本次 V3 改造做了四处核心调整：
+1. 取消提纲式源稿与 900 字必考清单指令，改为纯中文双源分喂（一手史料档案 + 强反例拆台包），不直灌英文 PDF 以切断翻译腔；
+2. 固定“一线实操/怀疑派 vs 底层机制/历史侦探”老友搭档，冷开场直奔现实反例，严禁 AI 捧哏和“明天开会三招”式收尾；
+3. 增补芝加哥大学法学院 Lisa Bernstein（1992）关于纽约钻石交易所（NYDDC）的一手研究——在曼哈顿 47 街，2,000 名钻石商做数百万美元生意竟靠握手和一句“Mazel u'broche”成交，靠内部仲裁和交易大厅“耻辱墙”全球封杀，集体躲着美国法院走；
+4. 聚焦聊透“熟人圈自证清白税”“剑桥学者 vs 格雷夫正面互撕”以及“企业拆人情换制度的死亡谷”，允许保留真实分歧。
+
+核验参考来源
+- Lisa Bernstein (1992), *Opting Out of the Legal System: Extralegal Contractual Relations in the Diamond Industry*, *Journal of Legal Studies*, 21(1), 115–157
+- Avner Greif (2012), *The Maghribi Traders: A Reappraisal?*, *The Economic History Review*, 65(2), 445–469
+- Jeremy Edwards &amp; Sheilagh Ogilvie (2008 / 2012), *Contract Enforcement, Institutions and Social Capital: the Maghribi Traders Reappraised*, CESifo Working Paper No. 2254</itunes:summary>
+      <itunes:author>sukar</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>19:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>7</itunes:episode>
+      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
+      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep007a/EP007A.mp3" length="18450109" type="audio/mpeg" />
+      <guid isPermaLink="false">zpd-podcast-ep007a</guid>
+      <pubDate>Mon, 28 Dec 2026 23:02:00 +0800</pubDate>
+    </item>
     <item>
       <title>EP007｜为什么更省钱的“熟人信用网”，最后反而输给了笨重昂贵的冷冰冰合同？</title>
       <description>十来年交情的老乡圈，微信说一声就能调走几十万的货，谁敢赖账全行当拉黑——零律师费、零扯皮、回款飞快；另一种老板跟亲兄弟也要白纸黑字落款、公证留痕，又慢又贵还见外。直觉里谁赢？

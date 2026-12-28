@@ -82,5 +82,17 @@
     "guid": "zpd-podcast-ep007",
     "pub_date_iso": "2026-12-28T06:13:26.421135+08:00",
     "pub_date_rfc2822": "Mon, 28 Dec 2026 06:13:26 +0800"
+  },
+  {
+    "episode": "EP007A",
+    "episode_num": 7,
+    "title": "【V3对照A·老友深聊】EP007｜纽约钻石商靠握手成交，熟人信用网真输给冷合同了吗？（deep-dive长版）",
+    "description": "本集是 EP007 的 V3 改造试听版 A（NotebookLM `deep-dive + long`，19:13），用于与原版 EP007（13:20）及对照版 B（`debate + long`，14:06）进行同题盲听对比。\n\n本次 V3 改造做了四处核心调整：\n1. 取消提纲式源稿与 900 字必考清单指令，改为纯中文双源分喂（一手史料档案 + 强反例拆台包），不直灌英文 PDF 以切断翻译腔；\n2. 固定“一线实操/怀疑派 vs 底层机制/历史侦探”老友搭档，冷开场直奔现实反例，严禁 AI 捧哏和“明天开会三招”式收尾；\n3. 增补芝加哥大学法学院 Lisa Bernstein（1992）关于纽约钻石交易所（NYDDC）的一手研究——在曼哈顿 47 街，2,000 名钻石商做数百万美元生意竟靠握手和一句“Mazel u'broche”成交，靠内部仲裁和交易大厅“耻辱墙”全球封杀，集体躲着美国法院走；\n4. 聚焦聊透“熟人圈自证清白税”“剑桥学者 vs 格雷夫正面互撕”以及“企业拆人情换制度的死亡谷”，允许保留真实分歧。\n\n核验参考来源\n- Lisa Bernstein (1992), *Opting Out of the Legal System: Extralegal Contractual Relations in the Diamond Industry*, *Journal of Legal Studies*, 21(1), 115–157\n- Avner Greif (2012), *The Maghribi Traders: A Reappraisal?*, *The Economic History Review*, 65(2), 445–469\n- Jeremy Edwards & Sheilagh Ogilvie (2008 / 2012), *Contract Enforcement, Institutions and Social Capital: the Maghribi Traders Reappraised*, CESifo Working Paper No. 2254",
+    "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep007a/EP007A.mp3",
+    "duration_sec": 1153,
+    "size_bytes": 18450109,
+    "guid": "zpd-podcast-ep007a",
+    "pub_date_iso": "2026-12-28T23:02:00.390912+08:00",
+    "pub_date_rfc2822": "Mon, 28 Dec 2026 23:02:00 +0800"
   }
 ]
