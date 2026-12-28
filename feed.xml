@@ -5,7 +5,7 @@
     <link>https://susssed.github.io/zpd-podcast-feed/</link>
     <language>zh-cn</language>
     <description>基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</description>
-    <lastBuildDate>Mon, 28 Dec 2026 23:02:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:03:34 +0800</lastBuildDate>
     <atom:link href="https://susssed.github.io/zpd-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>sukar</itunes:author>
     <itunes:subtitle>在最近发展区，每天向前多想一步</itunes:subtitle>
@@ -25,6 +25,38 @@
     <itunes:category text="Education">
       <itunes:category text="Self-Improvement" />
     </itunes:category>
+    <item>
+      <title>【V3对照B·锋锐交锋】EP007｜纽约钻石商靠握手成交，熟人信用网真输给冷合同了吗？（debate长版）</title>
+      <description>本集是 EP007 的 V3 改造试听版 B（NotebookLM `debate + long`，14:06），使用与对照版 A 完全相同的纯中文双源（地中海一手史料 + 纽约钻石交易所/剑桥拆台包）和极简指令，唯一变量是将 NotebookLM 生成模式从 `deep-dive` 切换为 `debate`，方便与原版 EP007（13:20）及对照版 A（19:13）做同题盲听对比。
+
+盲听建议重点对比：
+1. 相比原版 EP007，念稿感和报菜名感是否明显下降；
+2. 相比对照版 A（19 分钟松弛深聊），对照版 B（14 分钟锋锐交锋）是更有活人火药味，还是偏辩论赛腔调。
+
+核验参考来源
+- Lisa Bernstein (1992), *Opting Out of the Legal System: Extralegal Contractual Relations in the Diamond Industry*, *Journal of Legal Studies*, 21(1), 115–157
+- Avner Greif (2012), *The Maghribi Traders: A Reappraisal?*, *The Economic History Review*, 65(2), 445–469
+- Jeremy Edwards &amp; Sheilagh Ogilvie (2008 / 2012), *Contract Enforcement, Institutions and Social Capital: the Maghribi Traders Reappraised*, CESifo Working Paper No. 2254</description>
+      <itunes:summary>本集是 EP007 的 V3 改造试听版 B（NotebookLM `debate + long`，14:06），使用与对照版 A 完全相同的纯中文双源（地中海一手史料 + 纽约钻石交易所/剑桥拆台包）和极简指令，唯一变量是将 NotebookLM 生成模式从 `deep-dive` 切换为 `debate`，方便与原版 EP007（13:20）及对照版 A（19:13）做同题盲听对比。
+
+盲听建议重点对比：
+1. 相比原版 EP007，念稿感和报菜名感是否明显下降；
+2. 相比对照版 A（19 分钟松弛深聊），对照版 B（14 分钟锋锐交锋）是更有活人火药味，还是偏辩论赛腔调。
+
+核验参考来源
+- Lisa Bernstein (1992), *Opting Out of the Legal System: Extralegal Contractual Relations in the Diamond Industry*, *Journal of Legal Studies*, 21(1), 115–157
+- Avner Greif (2012), *The Maghribi Traders: A Reappraisal?*, *The Economic History Review*, 65(2), 445–469
+- Jeremy Edwards &amp; Sheilagh Ogilvie (2008 / 2012), *Contract Enforcement, Institutions and Social Capital: the Maghribi Traders Reappraised*, CESifo Working Paper No. 2254</itunes:summary>
+      <itunes:author>sukar</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>14:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>7</itunes:episode>
+      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
+      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep007b/EP007B.mp3" length="13542014" type="audio/mpeg" />
+      <guid isPermaLink="false">zpd-podcast-ep007b</guid>
+      <pubDate>Mon, 28 Dec 2026 23:03:34 +0800</pubDate>
+    </item>
     <item>
       <title>【V3对照A·老友深聊】EP007｜纽约钻石商靠握手成交，熟人信用网真输给冷合同了吗？（deep-dive长版）</title>
       <description>本集是 EP007 的 V3 改造试听版 A（NotebookLM `deep-dive + long`，19:13），用于与原版 EP007（13:20）及对照版 B（`debate + long`，14:06）进行同题盲听对比。
