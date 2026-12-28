@@ -106,5 +106,17 @@
     "guid": "zpd-podcast-ep007b",
     "pub_date_iso": "2026-12-28T23:03:34.951343+08:00",
     "pub_date_rfc2822": "Mon, 28 Dec 2026 23:03:34 +0800"
+  },
+  {
+    "episode": "EP008",
+    "episode_num": 8,
+    "title": "EP008｜越透明的考核榜单，为什么有时反而逼出最冷血的挑客与甩锅？",
+    "description": "把考核数据晒在阳光下、用透明榜单和强奖金倒逼专业水平，听起来简直天经地义。可上世纪九十年代美国纽约与宾州公开心脏搭桥手术死亡率排行榜后，真实数据却撕成了刺眼的两半：一边是总体风险调整死亡率暴跌 41%、劣质医院流失病人；另一边，芝加哥与斯坦福学者用全美医保大样本扒出，医生为了保排名开始系统性“挑轻拒重”，反而害得危重病人失去及时手术机会、拉低了整体社会福利。\n\n本期是《钟小樱之家》L3 深度对谈新架构首作：不报学术词条、不搞“明天开会给你三招”的听书套话，两位固定老友直接从这份撕裂的医院榜单杀入，把诺奖得主 Holmström & Milgrom（1991）的多任务委托代理模型、纽约心脏手术报告卡正反实证（Dranove et al. 2003 vs. Hannan et al. 1994 & Cutler et al. 2004），以及英国 NHS“指标与恐怖”自然实验（Propper et al. 2010）全部摆上台面正面硬刚——拆穿为什么透明考核既能治懒政、又能摧毁最值钱的不可量化工作，以及在 AI 全流程监控时代，这个两难为什么反而变得更棘手。\n\n核验参考来源\n- David Dranove, Daniel Kessler, Mark McClellan & Mark Satterthwaite (2003), *Is More Information Better? The Effects of \"Report Cards\" on Health Care Providers*, *Journal of Political Economy*, 111(3), 555–588（NBER WP 8697）\n- Bengt Holmström & Paul Milgrom (1991), *Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design*, *The Journal of Law, Economics, and Organization*, 7(Special Issue), 24–52\n- David M. Cutler, Robert S. Huckman & Mary Beth Landrum (2004), *The Role of Information in Medical Markets: An Analysis of Publicly Reported Outcomes in Cardiac Surgery*, *American Economic Review*, 94(2), 342–346（NBER WP 10489）\n- Carol Propper, Matt Sutton, Carolyn Whitnall & Frank Windmeijer (2010), *Incentives and Targets in Hospital Care: Evidence from a Natural Experiment*, *Journal of Public Economics*, 94(3–4), 318–335",
+    "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep008/EP008.mp3",
+    "duration_sec": 1308,
+    "size_bytes": 20935712,
+    "guid": "zpd-podcast-ep008",
+    "pub_date_iso": "2026-12-29T04:41:43.440270+08:00",
+    "pub_date_rfc2822": "Tue, 29 Dec 2026 04:41:43 +0800"
   }
 ]

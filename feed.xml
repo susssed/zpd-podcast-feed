@@ -5,7 +5,7 @@
     <link>https://susssed.github.io/zpd-podcast-feed/</link>
     <language>zh-cn</language>
     <description>基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</description>
-    <lastBuildDate>Mon, 28 Dec 2026 23:03:34 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:41:43 +0800</lastBuildDate>
     <atom:link href="https://susssed.github.io/zpd-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>sukar</itunes:author>
     <itunes:subtitle>在最近发展区，每天向前多想一步</itunes:subtitle>
@@ -25,6 +25,36 @@
     <itunes:category text="Education">
       <itunes:category text="Self-Improvement" />
     </itunes:category>
+    <item>
+      <title>EP008｜越透明的考核榜单，为什么有时反而逼出最冷血的挑客与甩锅？</title>
+      <description>把考核数据晒在阳光下、用透明榜单和强奖金倒逼专业水平，听起来简直天经地义。可上世纪九十年代美国纽约与宾州公开心脏搭桥手术死亡率排行榜后，真实数据却撕成了刺眼的两半：一边是总体风险调整死亡率暴跌 41%、劣质医院流失病人；另一边，芝加哥与斯坦福学者用全美医保大样本扒出，医生为了保排名开始系统性“挑轻拒重”，反而害得危重病人失去及时手术机会、拉低了整体社会福利。
+
+本期是《钟小樱之家》L3 深度对谈新架构首作：不报学术词条、不搞“明天开会给你三招”的听书套话，两位固定老友直接从这份撕裂的医院榜单杀入，把诺奖得主 Holmström &amp; Milgrom（1991）的多任务委托代理模型、纽约心脏手术报告卡正反实证（Dranove et al. 2003 vs. Hannan et al. 1994 &amp; Cutler et al. 2004），以及英国 NHS“指标与恐怖”自然实验（Propper et al. 2010）全部摆上台面正面硬刚——拆穿为什么透明考核既能治懒政、又能摧毁最值钱的不可量化工作，以及在 AI 全流程监控时代，这个两难为什么反而变得更棘手。
+
+核验参考来源
+- David Dranove, Daniel Kessler, Mark McClellan &amp; Mark Satterthwaite (2003), *Is More Information Better? The Effects of "Report Cards" on Health Care Providers*, *Journal of Political Economy*, 111(3), 555–588（NBER WP 8697）
+- Bengt Holmström &amp; Paul Milgrom (1991), *Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design*, *The Journal of Law, Economics, and Organization*, 7(Special Issue), 24–52
+- David M. Cutler, Robert S. Huckman &amp; Mary Beth Landrum (2004), *The Role of Information in Medical Markets: An Analysis of Publicly Reported Outcomes in Cardiac Surgery*, *American Economic Review*, 94(2), 342–346（NBER WP 10489）
+- Carol Propper, Matt Sutton, Carolyn Whitnall &amp; Frank Windmeijer (2010), *Incentives and Targets in Hospital Care: Evidence from a Natural Experiment*, *Journal of Public Economics*, 94(3–4), 318–335</description>
+      <itunes:summary>把考核数据晒在阳光下、用透明榜单和强奖金倒逼专业水平，听起来简直天经地义。可上世纪九十年代美国纽约与宾州公开心脏搭桥手术死亡率排行榜后，真实数据却撕成了刺眼的两半：一边是总体风险调整死亡率暴跌 41%、劣质医院流失病人；另一边，芝加哥与斯坦福学者用全美医保大样本扒出，医生为了保排名开始系统性“挑轻拒重”，反而害得危重病人失去及时手术机会、拉低了整体社会福利。
+
+本期是《钟小樱之家》L3 深度对谈新架构首作：不报学术词条、不搞“明天开会给你三招”的听书套话，两位固定老友直接从这份撕裂的医院榜单杀入，把诺奖得主 Holmström &amp; Milgrom（1991）的多任务委托代理模型、纽约心脏手术报告卡正反实证（Dranove et al. 2003 vs. Hannan et al. 1994 &amp; Cutler et al. 2004），以及英国 NHS“指标与恐怖”自然实验（Propper et al. 2010）全部摆上台面正面硬刚——拆穿为什么透明考核既能治懒政、又能摧毁最值钱的不可量化工作，以及在 AI 全流程监控时代，这个两难为什么反而变得更棘手。
+
+核验参考来源
+- David Dranove, Daniel Kessler, Mark McClellan &amp; Mark Satterthwaite (2003), *Is More Information Better? The Effects of "Report Cards" on Health Care Providers*, *Journal of Political Economy*, 111(3), 555–588（NBER WP 8697）
+- Bengt Holmström &amp; Paul Milgrom (1991), *Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design*, *The Journal of Law, Economics, and Organization*, 7(Special Issue), 24–52
+- David M. Cutler, Robert S. Huckman &amp; Mary Beth Landrum (2004), *The Role of Information in Medical Markets: An Analysis of Publicly Reported Outcomes in Cardiac Surgery*, *American Economic Review*, 94(2), 342–346（NBER WP 10489）
+- Carol Propper, Matt Sutton, Carolyn Whitnall &amp; Frank Windmeijer (2010), *Incentives and Targets in Hospital Care: Evidence from a Natural Experiment*, *Journal of Public Economics*, 94(3–4), 318–335</itunes:summary>
+      <itunes:author>sukar</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>21:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>8</itunes:episode>
+      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
+      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep008/EP008.mp3" length="20935712" type="audio/mpeg" />
+      <guid isPermaLink="false">zpd-podcast-ep008</guid>
+      <pubDate>Tue, 29 Dec 2026 04:41:43 +0800</pubDate>
+    </item>
     <item>
       <title>【V3对照B·锋锐交锋】EP007｜纽约钻石商靠握手成交，熟人信用网真输给冷合同了吗？（debate长版）</title>
       <description>本集是 EP007 的 V3 改造试听版 B（NotebookLM `debate + long`，14:06），使用与对照版 A 完全相同的纯中文双源（地中海一手史料 + 纽约钻石交易所/剑桥拆台包）和极简指令，唯一变量是将 NotebookLM 生成模式从 `deep-dive` 切换为 `debate`，方便与原版 EP007（13:20）及对照版 A（19:13）做同题盲听对比。
