@@ -1,1 +1,352 @@
-<!doctype html><html lang='zh-CN'><meta charset='utf-8'><title>钟小樱之家</title><body style='font-family:system-ui;max-width:640px;margin:48px auto;padding:0 20px;'><h1>钟小樱之家</h1><p>基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</p><p>RSS 订阅地址：<a href='./feed.xml'>feed.xml</a></p></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>钟小樱之家 · 在最近发展区，每天向前多想一步</title>
+  <meta name="description" content="基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。">
+  <link rel="alternate" type="application/rss+xml" title="钟小樱之家 RSS" href="./feed.xml">
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --surface-soft: #F3F1EC;
+      --ink: #1C1917;
+      --ink-muted: #57534E;
+      --accent: #0F766E;
+      --accent-soft: #E6F4F1;
+      --warm: #B45309;
+      --warm-soft: #FEF3C7;
+      --border: #E7E5E4;
+      --radius: 14px;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei UI", "Noto Sans CJK SC", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-size: 15px; line-height: 1.65; }
+    @supports (text-autospace: normal) {
+      body { text-autospace: normal; }
+      code, pre, .raw-value { text-autospace: no-autospace; }
+    }
+    code { font-family: var(--font-mono); font-size: max(11px, 0.875em); background: var(--surface-soft); padding: 2px 6px; border-radius: 5px; }
+    .tabular { font-variant-numeric: tabular-nums; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 128px; }
+
+    /* Masthead */
+    .hero { display: grid; grid-template-columns: 128px 1fr; gap: 24px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 26px; }
+    .cover { width: 128px; height: 128px; border-radius: 16px; object-fit: cover; border: 1px solid var(--border); background: var(--surface-soft); }
+    .hero h1 { margin: 0; font-size: 28px; line-height: 1.25; font-weight: 700; text-wrap: balance; }
+    .hero-sub { margin: 6px 0 0; font-size: 15px; color: var(--accent); font-weight: 600; }
+    .hero-desc { margin: 10px 0 0; font-size: 14px; color: var(--ink-muted); max-inline-size: 46em; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; border: 1px solid var(--border); background: var(--surface); color: var(--ink); text-decoration: none; cursor: pointer; }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+    .btn-primary:hover { background: #115E59; }
+    .btn:hover { border-color: var(--accent); }
+    .stats-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+    .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
+    .stat-val { font-size: 22px; font-weight: 700; line-height: 1.2; color: var(--ink); }
+    .stat-lbl { font-size: 12px; color: var(--ink-muted); margin-top: 4px; }
+
+    /* Filter toolbar */
+    .toolbar { margin-top: 26px; display: flex; flex-direction: column; gap: 12px; }
+    .search-box { width: 100%; min-height: 44px; padding: 10px 16px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); font-size: 14px; color: var(--ink); }
+    .search-box:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { min-height: 34px; padding: 6px 13px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--ink-muted); font-size: 13px; cursor: pointer; }
+    .pill.active { background: var(--ink); color: #FFFFFF; border-color: var(--ink); }
+
+    /* Episode cards */
+    .ep-list { display: flex; flex-direction: column; gap: 16px; margin-top: 20px; }
+    .ep-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
+    .ep-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center; }
+    .ep-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12px; color: var(--ink-muted); }
+    .tag { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; background: var(--surface-soft); color: var(--ink); }
+    .tag-accent { background: var(--accent-soft); color: #115E59; }
+    .tag-warm { background: var(--warm-soft); color: #92400E; }
+    .ep-title { margin: 12px 0 0; font-size: 19px; line-height: 1.35; font-weight: 700; text-wrap: balance; }
+    .ep-summary { margin: 10px 0 0; font-size: 14px; color: var(--ink-muted); max-inline-size: 46em; }
+    .concept-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .concept-chip { font-size: 12px; padding: 3px 10px; border-radius: 8px; background: var(--bg); border: 1px solid var(--border); color: var(--ink-muted); }
+    .ep-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .ep-panel { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .ep-panel[hidden] { display: none; }
+    .shownotes-pre { white-space: pre-wrap; font-family: var(--font-sans); font-size: 14px; line-height: 1.7; color: var(--ink); max-inline-size: 46em; margin: 0; }
+    .sources-list { margin: 14px 0 0; padding-left: 18px; font-size: 13px; }
+    .sources-list li { margin-bottom: 6px; overflow-wrap: anywhere; }
+    .sources-list a { color: var(--accent); }
+
+    /* Quiz inside card */
+    .quiz-block { display: flex; flex-direction: column; gap: 16px; }
+    .q-item { background: var(--bg); border-radius: 12px; padding: 16px; }
+    .q-head { font-size: 13px; font-weight: 700; color: var(--accent); }
+    .q-stem { margin: 6px 0 12px; font-size: 14px; color: var(--ink); }
+    .q-opts { display: flex; flex-direction: column; gap: 8px; }
+    .q-opt { text-align: left; min-height: 44px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--ink); font-size: 14px; cursor: pointer; display: flex; gap: 10px; align-items: flex-start; }
+    .q-opt:hover { border-color: var(--accent); }
+    .q-opt.correct { background: #ECFDF5; border-color: #059669; color: #065F46; }
+    .q-opt.wrong { background: #FEF2F2; border-color: #DC2626; color: #991B1B; }
+    .q-letter { font-weight: 700; min-width: 20px; }
+    .q-exp { margin-top: 10px; padding: 12px; border-radius: 10px; background: var(--surface); border-left: 3px solid var(--accent); font-size: 13px; color: var(--ink-muted); white-space: pre-wrap; }
+
+    /* Global sticky player */
+    .player-bar { position: fixed; left: 0; right: 0; bottom: 0; background: rgba(28, 25, 23, 0.96); color: #FAF9F6; padding: 12px 20px; border-top: 1px solid #44403C; z-index: 50; -webkit-font-smoothing: antialiased; }
+    .player-inner { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; }
+    .player-title { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .player-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .p-btn { min-height: 36px; min-width: 36px; padding: 6px 12px; border-radius: 999px; border: 1px solid #57534E; background: #292524; color: #FAF9F6; font-size: 13px; cursor: pointer; }
+    .p-btn-play { background: #0F766E; border-color: #0F766E; font-weight: 700; }
+    .player-seek { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; font-size: 12px; color: #D6D3D1; }
+    .player-seek input[type="range"] { flex: 1; accent-color: #14B8A6; }
+
+    footer { margin-top: 36px; font-size: 13px; color: var(--ink-muted); text-align: center; }
+
+    @media (max-width: 680px) {
+      .hero { grid-template-columns: 1fr; text-align: left; padding: 20px; }
+      .cover { width: 92px; height: 92px; }
+      .stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .player-inner { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .player-bar, .toolbar, .ep-actions { display: none !important; }
+      .ep-card { break-inside: avoid; border: 1px solid #888; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <img class="cover" src="./cover.jpg" alt="钟小樱之家 封面">
+      <div>
+        <h1>钟小樱之家</h1>
+        <p class="hero-sub">在最近发展区，每天向前多想一步</p>
+        <p class="hero-desc">基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./feed.xml">订阅 RSS Feed</a>
+          <button type="button" class="btn" id="copy-rss-btn">复制小宇宙订阅链接</button>
+          <span id="copy-tip" style="font-size:13px;color:var(--accent);" aria-live="polite"></span>
+        </div>
+      </div>
+    </header>
+
+    <section class="stats-row" aria-label="节目总览数据">
+      <div class="stat-card"><div class="stat-val tabular">9</div><div class="stat-lbl">已上线单集</div></div>
+      <div class="stat-card"><div class="stat-val tabular">7</div><div class="stat-lbl">覆盖前沿学科</div></div>
+      <div class="stat-card"><div class="stat-val tabular">2.5h</div><div class="stat-lbl">累计音频时长</div></div>
+      <div class="stat-card"><div class="stat-val tabular">28</div><div class="stat-lbl">核验一手论文/档案</div></div>
+    </section>
+
+    <section class="toolbar" aria-label="检索与领域筛选">
+      <input type="search" id="search-input" class="search-box" placeholder="搜索期号、标题、核心概念或论文关键词…">
+      <div class="pills" id="domain-pills"><button type="button" class="pill active" data-domain="all">全部领域</button><button type="button" class="pill" data-domain="macro_trade_finance">宏观金融与全球供应链</button><button type="button" class="pill" data-domain="game_theory_mechanism">博弈论与机制设计</button><button type="button" class="pill" data-domain="institutional_history">商业史与制度演进</button><button type="button" class="pill" data-domain="cognitive_metacognition">认知科学与元认知学习</button><button type="button" class="pill" data-domain="complex_systems">复杂系统与二阶效应</button><button type="button" class="pill" data-domain="decision_behavioral">决策科学与行为经济学</button><button type="button" class="pill" data-domain="ai_tech_economics">AI 底层演进与组织经济学</button></div>
+    </section>
+
+    <section class="ep-list" id="ep-list" aria-live="polite"></section>
+
+    <footer>
+      <p>钟小樱之家 · 主理人 sukar · 基于维果茨基「最近发展区（ZPD）」方法论构建</p>
+      <p>RSS：<a href="./feed.xml" style="color:var(--accent);" class="raw-value">https://susssed.github.io/zpd-podcast-feed/feed.xml</a></p>
+    </footer>
+  </main>
+
+  <aside class="player-bar" id="player-bar" aria-label="全局音频播放器">
+    <div class="player-inner">
+      <div class="player-title" id="p-title">选择任意一期开始收听</div>
+      <div class="player-controls">
+        <button type="button" class="p-btn" id="p-back">-15s</button>
+        <button type="button" class="p-btn p-btn-play" id="p-toggle">播放</button>
+        <button type="button" class="p-btn" id="p-fwd">+15s</button>
+        <button type="button" class="p-btn tabular" id="p-rate">1.0x</button>
+      </div>
+      <div class="player-seek">
+        <span class="tabular" id="p-cur">00:00</span>
+        <input type="range" id="p-range" min="0" max="100" value="0" aria-label="播放进度">
+        <span class="tabular" id="p-dur">00:00</span>
+      </div>
+    </div>
+    <audio id="audio-el" preload="none"></audio>
+  </aside>
+
+  <script>
+    const RSS_URL = "https://susssed.github.io/zpd-podcast-feed/feed.xml";
+    const EPISODES = [{"episode": "EP010", "title": "EP010｜全网都在喊“去美元化”，为什么一遇危机资金反而狂冲美债？", "description": "一边是美债规模膨胀、央行储备里美元占比从本世纪初约 71% 缓降到近年 56%–58%；另一边是全球外汇交易中约 88%–89% 仍有一端挂着美元，且 2020 年 3 月美股四次熔断时，全球资金反而涌向美元，逼得美联储启动峰值约 4490 亿美元的央行互换救火。\n\n这一期我们直接摆开四篇 NBER 核心论文正面交锋，既拆解“为什么短期很难逃”，也拆穿“永远稳如泰山”与“多极一定更稳”这两种单边幻想：\n- 新特里芬困境：全球越渴求安全资产，越推着美元供给扩张，却也在慢慢挤压它的安全余量；\n- Gopinath & Stein 拆出的计价与融资互补：两个非美国家做生意也按美元开票，新兴市场企业因此背上美元债务，危机里抢美元往往是在还债保命；\n- 埃莱娜·雷伊的二元悖论：资本账户只要敞开，浮动汇率也挡不住美联储牵动的全球金融周期；\n- 两道反向拆台：Eichengreen & Flandreau 用 1920–1930 年代央行账本证明美元早在 1920 年代中期就首次超过英镑，所谓“永不松动”站不住脚；而 Farhi & Maggiori 重提的努克斯警告也提醒，缺乏单一锚的多极储备体系未必更安稳。\n\n本期金句\n- 「危机里抢美元的企业和银行，很多时候不是看好美国，而是资产负债表上欠着它的债。」\n- 「国际货币体系最难缠的地方在于：短期逃不开旧锚，长期托不住膨胀，多极切换本身又未必更温柔。」\n\n核验参考来源\n- Gita Gopinath & Jeremy C. Stein (2018), *Banking, Trade, and the making of a Dominant Currency*, NBER WP 24485 — https://www.nber.org/papers/w24485\n- Hélène Rey (2015), *Dilemma not Trilemma: The Global Financial Cycle and Monetary Policy Independence*, NBER WP 21162 — https://www.nber.org/papers/w21162\n- Emmanuel Farhi & Matteo Maggiori (2016/2018), *A Model of the International Monetary System*, NBER WP 22295 — https://www.nber.org/papers/w22295\n- Barry Eichengreen & Marc Flandreau (2008), *The Rise and Fall of the Dollar, or When Did the Dollar Replace Sterling as the Leading International Currency?*, NBER WP 14154 — https://www.nber.org/papers/w14154\n\n听后 3 题自测（不附答案，防剧透）\nQ1｜机制辨析：2020 年 3 月美国本土疫情扩散、美股四次熔断，美元指数却逆势走强，美联储不得不紧急启动最高约 4490 亿美元的央行美元互换。结合本期机制，最合理的解释是？\nA. 非美企业与银行在美元计价下背负美元债，动荡引发回补美元流动性的挤兑需求。\nB. 全球主要央行受布雷顿森林旧约约束，必须按每盎司 35 美元固定汇率持续购入美元。\nC. 多数海外资金认为美国实体经济受冲击较轻，因此将美元视作高弹性成长资产追买。\nD. 浮动汇率国家主动联合拉升美元汇率，意在保护自身出口企业免受大宗商品涨价影响。\nQ2｜陌生场景迁移：一家主营东南亚与拉美出口的制造企业，采购原材料与海运均用美元计价，也在境外银行借入大额美元短贷；近期它把主要客户收款改为当地本币以分散美元风险。它最可能踩进什么暗坑？\nA. 当地客户收到本币发票后通常会提高采购频次，但企业必须为此多缴双边进口关税。\nB. 只要出口目的地实行自由浮动汇率，当地本币在美联储加息周期里通常就会与美元同步走强。\nC. 采购成本和应收货款天然可以对冲汇率波动，即便负债端仍是美元也不会产生现金流缺口。\nD. 收入换成易受周期冲击的本币而负债留在美元，紧缩期易触发严重货币错配与兑付挤压。\nQ3｜边界条件识别：结合 Eichengreen 与 Flandreau 对 1920–1930 年代储备账本的重估，以及 Farhi 与 Maggiori 的多极模型，下列哪项判断最贴合货币霸权演变的真实边界？\nA. 只要贸易发票仍以单一货币计价，该货币在央行储备中的份额就不会在二十年内出现明显松动。\nB. 只要两个大国签署双边本币结算协议，原有主导货币的全球银行融资网络就会在短期内迅速解体。\nC. 储备货币切换可伴随双雄并存与反复拉锯，但多极格局下资金更易切换，未必比单极体系更稳定。\nD. 多极储备货币格局天生消除主权信用挤兑风险，只要降低美元占比就能自动平抑全球金融周期波动。\n作答口令：回复「EP010 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。", "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep010/EP010.mp3", "duration_sec": 767, "duration_str": "12:47", "date": "2026-12-30", "domain_id": "macro_trade_finance", "domain_label": "宏观金融与全球供应链", "level": "L3", "concepts": ["全球都在骂美元霸权、都在“去美元化”，为什么一遇危机资金反而狂冲美债？"], "sources": ["https://en.wikipedia.org/wiki/Triffin_dilemma", "https://www.nber.org/papers/w21162", "https://www.nber.org/papers/w22295", "https://www.nber.org/papers/w24485"], "quiz": [{"num": 1, "question_id": "Q1", "label": "机制辨析", "stem": "2020 年 3 月美国本土疫情扩散、美股四次熔断，美元指数却逆势走强，美联储不得不紧急启动最高约 4490 亿美元的央行美元互换。结合本期机制，最合理的解释是？", "options": [{"letter": "A", "text": "非美企业与银行在美元计价下背负美元债，动荡引发回补美元流动性的挤兑需求。"}, {"letter": "B", "text": "全球主要央行受布雷顿森林旧约约束，必须按每盎司 35 美元固定汇率持续购入美元。"}, {"letter": "C", "text": "多数海外资金认为美国实体经济受冲击较轻，因此将美元视作高弹性成长资产追买。"}, {"letter": "D", "text": "浮动汇率国家主动联合拉升美元汇率，意在保护自身出口企业免受大宗商品涨价影响。"}], "answer": "A", "explanation": "- **考点映射**：Gopinath & Stein（NBER w24485）贸易计价与安全资产互补锁定 + Hélène Rey（NBER w21162）全球金融周期与美元流动性挤兑（2020 年 3 月美联储约 4490 亿美元互换峰值）。\n- **逐项拆解**：\n  - **A 对**：精准抓住非美部门资产负债表上的美元债务刚性——危机来临时抢购美元是为了去杠杆与偿债保命，而不是看好美国增长。\n  - **B 错**：布雷顿森林体系与每盎司 35 美元黄金兑换早在 1971 年就已终结。\n  - **C 错**：把恐慌避险与债务回补误读成顺周期追涨，颠倒了美元在危机中的角色。\n  - **D 错**：美元突然飙升反而会通过进口计价和融资收紧挤压他国，并非各国央行乐见的主动拉升。"}, {"num": 2, "question_id": "Q2", "label": "陌生场景迁移", "stem": "一家主营东南亚与拉美出口的制造企业，采购原材料与海运均用美元计价，也在境外银行借入大额美元短贷；近期它把主要客户收款改为当地本币以分散美元风险。它最可能踩进什么暗坑？", "options": [{"letter": "A", "text": "当地客户收到本币发票后通常会提高采购频次，但企业必须为此多缴双边进口关税。"}, {"letter": "B", "text": "只要出口目的地实行自由浮动汇率，当地本币在美联储加息周期里通常就会与美元同步走强。"}, {"letter": "C", "text": "采购成本和应收货款天然可以对冲汇率波动，即便负债端仍是美元也不会产生现金流缺口。"}, {"letter": "D", "text": "收入换成易受周期冲击的本币而负债留在美元，紧缩期易触发严重货币错配与兑付挤压。"}], "answer": "D", "explanation": "- **考点映射**：Gopinath & Stein 内生货币错配（Currency Mismatch）+ Rey 二元悖论下的资本周期传导。\n- **逐项拆解**：\n  - **A 错**：换本币开票并不自动增加双边关税，偏离了核心金融风险。\n  - **B 错**：恰好与现实相反——美联储加息引发全球金融周期收紧时，新兴市场本币往往面临外流贬值压力，浮动汇率挡不住这一冲击。\n  - **C 错**：错把“分散计价”等同于“消除敞口”；收入端换成弱势本币而成本与负债留在美元里，反而撕开了风险对冲。\n  - **D 对**：直击经典资产负债表错配——币种不匹配在平淡期靠低息掩盖，紧缩期会同时击中汇兑损益和到期偿债能力。"}, {"num": 3, "question_id": "Q3", "label": "边界条件识别", "stem": "结合 Eichengreen 与 Flandreau 对 1920–1930 年代储备账本的重估，以及 Farhi 与 Maggiori 的多极模型，下列哪项判断最贴合货币霸权演变的真实边界？", "options": [{"letter": "A", "text": "只要贸易发票仍以单一货币计价，该货币在央行储备中的份额就不会在二十年内出现明显松动。"}, {"letter": "B", "text": "只要两个大国签署双边本币结算协议，原有主导货币的全球银行融资网络就会在短期内迅速解体。"}, {"letter": "C", "text": "储备货币切换可伴随双雄并存与反复拉锯，但多极格局下资金更易切换，未必比单极体系更稳定。"}, {"letter": "D", "text": "多极储备货币格局天生消除主权信用挤兑风险，只要降低美元占比就能自动平抑全球金融周期波动。"}], "answer": "C", "explanation": "- **考点映射**：Eichengreen & Flandreau（NBER w14154）1920s–1930s 双币并行与非线性切换证据 + Farhi & Maggiori（NBER w22295）努克斯多极不稳定警告（Nurkse warning）。\n- **逐项拆解**：\n  - **A 错**：忽视了 1920 年代中期美元已首次在储备端反超英镑的历史事实，夸大了网络惯性的绝对刚性。\n  - **B 错**：低估了 BIS 88%–89% 外汇交易端、计价和融资互补飞轮带来的粘性，把渐进漏水误判为即时解体。\n  - **C 对**：同时守住两条经验证据——货币切换可以多币并行、来回拉锯（并非非此即彼），且缺乏单一锚的多极储备体系反而可能放大切换期的动荡。\n  - **D 错**：直接违背努克斯警告——多种近似安全资产并存反而降低切换门槛，可能加剧主权债务和汇率之间的自我实现式震荡。"}]}, {"episode": "EP008", "title": "EP008｜越透明的考核榜单，为什么有时反而逼出最冷血的挑客与甩锅？", "description": "把考核数据晒在阳光下、用透明榜单和强奖金倒逼专业水平，听起来简直天经地义。可上世纪九十年代美国纽约与宾州公开心脏搭桥手术死亡率排行榜后，真实数据却撕成了刺眼的两半：一边是总体风险调整死亡率暴跌 41%、劣质医院流失病人；另一边，芝加哥与斯坦福学者用全美医保大样本扒出，医生为了保排名开始系统性“挑轻拒重”，反而害得危重病人失去及时手术机会、拉低了整体社会福利。\n\n本期是《钟小樱之家》L3 深度对谈新架构首作：不报学术词条、不搞“明天开会给你三招”的听书套话，两位固定老友直接从这份撕裂的医院榜单杀入，把诺奖得主 Holmström & Milgrom（1991）的多任务委托代理模型、纽约心脏手术报告卡正反实证（Dranove et al. 2003 vs. Hannan et al. 1994 & Cutler et al. 2004），以及英国 NHS“指标与恐怖”自然实验（Propper et al. 2010）全部摆上台面正面硬刚——拆穿为什么透明考核既能治懒政、又能摧毁最值钱的不可量化工作，以及在 AI 全流程监控时代，这个两难为什么反而变得更棘手。\n\n核验参考来源\n- David Dranove, Daniel Kessler, Mark McClellan & Mark Satterthwaite (2003), *Is More Information Better? The Effects of \"Report Cards\" on Health Care Providers*, *Journal of Political Economy*, 111(3), 555–588（NBER WP 8697）\n- Bengt Holmström & Paul Milgrom (1991), *Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design*, *The Journal of Law, Economics, and Organization*, 7(Special Issue), 24–52\n- David M. Cutler, Robert S. Huckman & Mary Beth Landrum (2004), *The Role of Information in Medical Markets: An Analysis of Publicly Reported Outcomes in Cardiac Surgery*, *American Economic Review*, 94(2), 342–346（NBER WP 10489）\n- Carol Propper, Matt Sutton, Carolyn Whitnall & Frank Windmeijer (2010), *Incentives and Targets in Hospital Care: Evidence from a Natural Experiment*, *Journal of Public Economics*, 94(3–4), 318–335", "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep008/EP008.mp3", "duration_sec": 1308, "duration_str": "21:48", "date": "2026-12-29", "domain_id": "game_theory_mechanism", "domain_label": "博弈论与机制设计", "level": "L3", "concepts": ["多任务委托代理与注意力抽干（Multitask Principal-Agent）", "透明报告卡挑客反噬 vs 淘汰劣质供给双边实证张力", "岗位拆分的风控僵死与 AI 全流程监控下的表演型合规"], "sources": ["https://www.nber.org/papers/w8697", "https://ideas.repec.org/a/oup/jleorg/v7y1991i0p24-52.html", "https://www.nber.org/papers/w10489", "https://ideas.repec.org/a/eee/pubeco/v94y2010i3-4p318-335.html"], "quiz": [{"num": 1, "question_id": "Q1", "label": "机制辨析", "stem": "结合 Holmström & Milgrom（1991）的多任务委托代理机制与 Dranove 等（2003）的心脏手术报告卡研究，下列哪项解释**最精准**？", "options": [{"letter": "A", "text": "纽约和宾州心脏手术排行榜引发挑客，是因为医生缺乏职业道德，只要把死亡率指标算得再细一点、奖惩力度再翻倍，挑客就会自动消失。"}, {"letter": "B", "text": "当代理人同时承担“易量化”和“难量化”两类竞争注意力的任务时，对易量化指标施加高强度奖惩或排名压力，会系统性抽干难量化任务的投入；心脏手术榜单之所以在短期内伤害高危病人，正因风险调整模型抓不住全部隐蔽病情，诱发了理性“挑轻拒重”。"}, {"letter": "C", "text": "多任务模型证明，所有行业只要存在公开考核数据就必然降低社会福利，因此任何公共服务和企业管理都应当彻底废除绩效指标。"}, {"letter": "D", "text": "心脏手术报告卡在纽约州导致总体风险调整后死亡率上升了 41%，证明透明信息没有任何正面价值。"}], "answer": "B", "explanation": "- **考点映射**：Holmström & Milgrom（1991）多任务委托代理模型的注意力抽干效应 + Dranove 等（2003）心脏手术报告卡的挑客机制。\n- **逐项拆解**：\n  - **A 错**：挑客不是孤立的个人道德问题，而是激励结构产物；在风险模型不可能 100% 捕捉隐蔽病情的前提下，把奖惩力度翻倍只会加剧挑客。\n  - **B 对**：精准概括“易量化任务强激励 → 抽干难量化任务投入”的底层力学，以及榜单下挑轻拒重伤害高危病人的具体链路。\n  - **C 错**：忽略了 Hannan 等（1994）、Cutler 等（2004）及 Propper 等（2010）等正方实证，把有条件的机制夸大成“废除一切指标”的教条。\n  - **D 错**：事实颠倒——Hannan 等（1994）记录的是纽约州 1989–1992 年风险调整后死亡率**下降**了 41%。"}, {"num": 2, "question_id": "Q2", "label": "陌生场景迁移", "stem": "一家中型跨境供应链公司为提振业绩，决定把同一批客户经理的月度奖金 90% 直接挂钩“当月新签约货量 + 放账审批速度”，同时在公司大屏滚动公示排名。三个月后，签约货量飙升，但半年后集中爆发多笔大额海外坏账——原来客户经理把本该花在核查陌生买家底细、拦截异常账期的精力全砍掉了，专挑风险隐患藏在半年后的高风险新客冲榜。按照 Holmström & Milgrom（1991）的机制逻辑，最治本的架构调整是？", "options": [{"letter": "A", "text": "继续保留原岗原考核，只是发一封全员邮件严厉批评员工“缺乏主人翁风控意识”。"}, {"letter": "B", "text": "把大屏排名改成每周更新一次，再把签约货量奖金权重提到 95%，逼大家更拼命工作。"}, {"letter": "C", "text": "从岗位与激励结构入手做任务隔离（将“前端拓展签单”与“独立授信风控”拆给不同激励结构的主体/岗位），或显著降低前端单一短期货量指标的激励强度并绑定跨周期回款责任，避免高强度单指标抽干风控投入。"}, {"letter": "D", "text": "彻底取消所有销售业绩记录，让全员改拿无差别固定工资且不再追踪任何坏账或签单数据。"}], "answer": "C", "explanation": "- **考点映射**：从“道德说教/加码单指标”切换到 Holmström & Milgrom 的**岗位拆分（Job Design）与激励强度校准**。\n- **逐项拆解**：\n  - **A 错**：道德喊话无法对抗 90% 奖金权重构成的理性激励。\n  - **B 错**：加码单一短期货量指标和排名频率，只会把风控注意力抽干得更彻底。\n  - **C 对**：直击核心——把互相冲突的易量化（冲量）与难量化（长尾风控）任务通过岗位拆分隔离，并压低单维度短期激励强度、引入跨周期约束。\n  - **D 错**：滑向另一端极端（完全信息暗箱与大锅饭平庸），违背本期强调的双向僵局平衡。"}, {"num": 3, "question_id": "Q3", "label": "边界条件识别", "stem": "对比 Dranove 等（2003）与 Propper 等（2010，英格兰 vs 苏格兰 NHS 等候时间指标）两组实证的分歧，在以下哪种场景下，推行**高强度、公开透明的单一硬指标**最不容易引发灾难性的“多任务抽干与挑客反噬”？", "options": [{"letter": "A", "text": "高度复杂的疑难危重外科手术，医生面诊掌握大量风险模型无法量化的隐蔽病情，且拥有极高自主挑客权。"}, {"letter": "B", "text": "研发前沿未知技术的核心算法团队，需要兼顾长期架构安全和短期看不出成败的底层探索。"}, {"letter": "C", "text": "流程高度标准化、结果核心维度单一且可低成本客观核验、几乎不存在“挑客空间”或严重隐蔽质量暗角的重复性作业（如标准流水线合规质检或公开透明的统一时效通道，同时有基础底线抽检兜底）。"}, {"letter": "D", "text": "企业法务与合规负责人同时背负“极速放行每笔业务零卡顿”的强计件排名与“未来三年零重大诉讼风险”的隐性职责。"}], "answer": "C", "explanation": "- **考点映射**：识别高强度透明硬指标的适用边界——低信息不对称、低挑客空间、质量维度可客观验证。\n- **逐项拆解**：\n  - **A 错**：正是 Dranove 等（2003）揭示的挑客重灾区。\n  - **B 错**：前沿探索高度不可量化，强硬单指标最易催生指标垃圾。\n  - **C 对**：当任务本身维度单一、结果可低成本客观验证、挑客空间极小且有底线抽检时，强指标最容易像 Propper 等（2010）所示那样显著提效而不破坏隐蔽质量。\n  - **D 错**：把“极速放行”与“长尾零风险”强行绑在同一人身上的典型多任务自杀设计。"}]}, {"episode": "EP007", "title": "EP007｜为什么更省钱的“熟人信用网”，最后反而输给了笨重昂贵的冷冰冰合同？", "description": "十来年交情的老乡圈，微信说一声就能调走几十万的货，谁敢赖账全行当拉黑——零律师费、零扯皮、回款飞快；另一种老板跟亲兄弟也要白纸黑字落款、公证留痕，又慢又贵还见外。直觉里谁赢？\n\n本期是「商业史、制度演进与科学哲学」领域的首次登场（7 大前沿领域首轮拼图完整收官！），延续 L2 进阶深度与“零公式、只讲透 1 个规律”的克制，带你穿越回公元 11–12 世纪的地中海，拆解信任的规模天花板。\n\n一边是把开罗藏经库商函写满 80%、靠多边声誉惩罚把代理人管得服服帖帖的马格里布犹太商人（怕起疑心竟主动摊分胡椒高价利润！）；一边是没有紧密连坐网、只好早早把交易刻进公证册的热那亚商人——短短三十年里，热那亚远程贸易参与者中有 33%（450/1,363） 已经是外地陌生人。更硬核的是，我们没有停在“非黑即白的爽文寓言”，而是完整还原了剑桥学者 Edwards & Ogilvie 与斯坦福学者 Greif 长达数年的顶级学术交锋：究竟是“零法庭 vs 零声誉”，还是主力承重墙的比重之差？最后划清一条实用硬边界，帮你看清什么时候该死守热乎乎的熟人信用，什么时候必须咬牙交那笔“冷冰冰规则”的学费。\n\n本期金句\n- 「关系型声誉网卖的是“低启动成本”，代价是“硬规模上限”；非人格化制度收的是“高启动学费”，买的是“无边界扩圈权”。」\n- 「任何把历史切分成非黑即白的伟大寓言，听完都要多问一句：真实证据支持的，是“主力承重墙的比重之差”，还是被夸张成了“绝对排斥”？」\n\n核验参考来源\n- Avner Greif (2012), *The Maghribi Traders: A Reappraisal?*, *The Economic History Review*, 65(2), 445–469\n- Jeremy Edwards & Sheilagh Ogilvie (2008 / 2012), *Contract Enforcement, Institutions and Social Capital: the Maghribi Traders Reappraised*, CESifo Working Paper No. 2254（正式版刊于 *The Economic History Review*, 65(2), 421–444, 2012）\n- Avner Greif (1993), *Contract Enforceability and Economic Institutions in Early Trade: the Maghribi Traders' Coalition*, *American Economic Review*, 83(3), 525–548\n- Avner Greif (1994), *Cultural Beliefs and the Organization of Society: A Historical and Theoretical Reflection on Collectivist and Individualist Societies*, *Journal of Political Economy*, 102(5), 912–950", "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep007/EP007.mp3", "duration_sec": 800, "duration_str": "13:20", "date": "2026-12-28", "domain_id": "institutional_history", "domain_label": "商业史与制度演进", "level": "L2", "concepts": ["信任的规模天花板（关系型多边声誉联盟 vs 非人格化制度）", "排斥圈外人、信号失真与制度惰性的二阶死锁", "主力承重墙比重之差 vs 绝对二元叙事（史料重估）"], "sources": ["https://web.stanford.edu/~avner/Greif_Papers/2012_Greif_EHR.pdf", "https://www.ifo.de/DocDL/cesifo1_wp2254.pdf", "https://ideas.repec.org/a/aea/aecrev/v83y1993i3p525-48.html", "https://ideas.repec.org/a/ucp/jpolec/v102y1994i5p912-50.html"], "quiz": [{"num": 1, "question_id": "Q1", "label": "机制辨析", "stem": "结合本期核心机制以及 Edwards & Ogilvie（2008/2012）与 Greif（2012）的学术重估，下列哪一项表述**最准确**？", "options": [{"letter": "A", "text": "马格里布商人因宗教禁令绝对禁止使用正式法庭，被迫发明了全圈子连坐；而热那亚人完全没有私人声誉顾虑，纯粹依赖法官解决一切纠纷。"}, {"letter": "B", "text": "多边声誉联盟靠“圈内失信即损失整张网未来合作”压低了小圈子交易成本，但二阶副作用是天然排斥圈外陌生人、削弱建设非人格化制度的动力；同时学术争论提醒，真实历史上双方是主力承重比重之差，而非“零法庭 vs 零声誉”的绝对对立。"}, {"letter": "C", "text": "只要把马格里布商人的通信网扩大十倍、拉入更多陌生城邦商人，多边声誉惩罚就能比正式法庭更便宜、更准确地自动扩张。"}, {"letter": "D", "text": "巴勒莫商人 Khallūf 主动摊分胡椒高价利润，是因为他在 1063 年输掉了法庭诉讼，被法官强制判决赔款。"}], "answer": "B", "explanation": "同时命中本期两个最硬核的 L2 层次：① 解释了多边声誉惩罚的核心威慑（失信成本 = 失去整张网未来合作）及其二阶死锁（排斥圈外陌生人 + 因短期够用而缺乏动力修建非人格化制度）；② 准确吸收了 Edwards & Ogilvie（2008/2012）与 Greif（2012）的学术交锋——真实世界并不是“马格里布绝对零法庭 vs 热那亚绝对零声誉”，而是**主力承重机制比重之差**。"}, {"num": 2, "question_id": "Q2", "label": "陌生场景迁移", "stem": "一家做特种精密耗材撮合的创业平台，前两年靠创始人所在的“20 人老乡经销商微信群”飞速起量——谁敢发次品或拖尾款，群里通报一声直接踢群社死，几乎零坏账、零合同扯皮。今年平台准备扩到全国 **600 家跨省陌生工厂和买家**，结果坏账与罗生门激增，群里天天互甩截图站队。老元老建议：“再建 30 个大群、让群主每天审截图发通缉令就行，别搞什么繁琐的托管和质检合同，太慢太伤感情！”按本期底层机制，最清醒的破局方案是？", "options": [{"letter": "A", "text": "听老元老的，把“谁敢违约全网拉黑”的群规字号加粗，要求新厂拉三个熟人担保入群，坚决不引入冷冰冰的质检标准与资金托管。"}, {"letter": "B", "text": "彻底解散老微信群并一刀切禁止老客户私下沟通，哪怕老熟人之间几千块钱的日常临时调货也必须走全套公证和 30 页定制合同。"}, {"letter": "C", "text": "识别平台已撞上关系型声誉网的“规模天花板”（陌生人涌入导致信息真假难辨、误伤与自证成本飙升），把新扩业务的主承重墙切换到非人格化机制——标准化质检指标、第三方资金托管与可验证的凭证仲裁，同时在核心小圈子保留熟人信用加速匹配。"}, {"letter": "D", "text": "把坏账归咎于“这批新厂素质太差”，只提高入群保证金却不建独立质检与托管流程，继续靠群主人工判案。"}], "answer": "C", "explanation": "将 11–12 世纪地中海制度演化机制完整迁移至现代 B2B 撮合平台。“20 人老乡群零坏账 → 600 家跨省陌生厂罗生门与互甩截图”正是关系型声誉网撞上规模天花板的教科书信号。破局不是靠“更多大群 + 群主发通缉令”（那只会把核实失真成本成倍放大），而是把新扩业务的主承重墙切换到**非人格化制度**（标准化质检 + 第三方资金托管 + 可验证凭证仲裁），同时保留老核心圈子的低摩擦协同。"}, {"num": 3, "question_id": "Q3", "label": "边界条件识别", "stem": "以下四种业务场景中，哪一种**最适合继续把“熟人/小圈子声誉网”作为主承重机制**，而不必急着上马昂贵繁琐的正式合同与跨机构仲裁体系？", "options": [{"letter": "A", "text": "一家跨境物流撮合平台，计划一年内把承运商池从 15 家熟人车队扩充到 800 家分布于 12 国的陌生中小车队，单柜货值动辄数百万。"}, {"letter": "B", "text": "某高新技术企业准备把一套非标定制算法源码交给素未谋面的外包团队开发，涉及核心商业秘密与数千万元未来收益归属，且交付后极难回滚。"}, {"letter": "C", "text": "某个只有 12 家长期合作街坊老店的本地烘焙原料调货群：大家知根知底、每周固定碰面，调货都是几百到一两千元的临时借用面粉黄油，口头说清灵活高效且容错高，走正式采购合同的摩擦成本反而高于原料本身。"}, {"letter": "D", "text": "某商业银行计划面向全国无抵押中小商户发放标准化线上信用贷款，单户信息高度不对称，且借款人与银行毫无线下社交重叠。"}], "answer": "C", "explanation": "完整命中本期反教条硬边界的四个判断条件：① 圈子极小且高度稳定（12 家长期街坊老店、每周碰面）；② 单笔金额小、风险可控且容错高（几百到一两千元临时借原料）；③ 交易高频且非标细节灵活；④ 正式合同摩擦成本远高于标的本身价值。此时保留熟人声誉网才是最理性的制度选择。"}]}, {"episode": "EP006", "title": "EP006｜为什么你以为“早懂了”的常识，拿张白纸画因果链三十秒就卡壳？（解释深度错觉）", "description": "拉链天天拉，抽水马桶天天冲。如果满分 7 分，你给自己对它们内部原理的理解打几分？可真要你关掉手机、在白纸上把滑块里牙齿咬合的因果动作一步步画出来，大多数人两行就卡壳。\n\n这不是记性差，而是认知心理学里的解释深度错觉（Illusion of Explanatory Depth）。本期我们首次跨入「认知科学与元认知学习」领域，延续 L2 进阶深度与“零公式、只讲透一个规律”的克制，带你拆解大脑的两层欺骗：个体层怎么被操作熟悉感骗过去，以及现代职场里的搜索引擎和专家知识共同体怎么把“找得到、别人懂”偷偷记到你自己名下。\n\n配合四项权威期刊实验——耶鲁 48 件日常物品打脸测试、六大争议政策“问理由 vs 拆机制”反转（连捐款意愿都下降）、搜索模式跨界膨胀实验，以及“会发光的石头”专家光环研究——带走明天开会就能用的 3 个戳泡泡动作，并守住一条防教条硬边界：成熟黑盒安心交给分工，只有遇上高赌注拍板、改规则排障与跨条件迁移时，必须掀开盖子看一眼。\n\n本期金句\n- 「开会问“你为什么觉得这方案行”，只会收获更激昂的站队；只有问“第 2 步怎么推动第 3 步”，虚高的笃定才会当场泄气。」\n- 「真正的聪明，不是消灭所有黑盒，而是清清楚楚知道哪几个黑盒你必须打开盖子看一眼。」\n\n核验参考来源\n- Leonid Rozenblit & Frank Keil (2002), *The misunderstood limits of folk science: An illusion of explanatory depth*, *Cognitive Science*, 26(5), 521–562 (PMC3062901)\n- Philip M. Fernbach, Todd Rogers, Craig R. Fox & Steven A. Sloman (2013), *Political extremism is supported by an illusion of understanding*, *Psychological Science*, 24(6), 939–946 (PMID 23620547)\n- Matthew Fisher, Mariel K. Goddu & Frank C. Keil (2015), *Searching for explanations: How the Internet inflates estimates of internal knowledge*, *Journal of Experimental Psychology: General*, 144(3), 674–687 (PMID 25822461)\n- Steven A. Sloman & Nathaniel Rabb (2016), *Your understanding is my understanding: Evidence for a community of knowledge*, *Psychological Science*, 27(11), 1451–1460 (PMID 27670662)", "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep006/EP006.mp3", "duration_sec": 701, "duration_str": "11:41", "date": "2026-12-27", "domain_id": "cognitive_metacognition", "domain_label": "认知科学与元认知学习", "level": "L2", "concepts": ["解释深度错觉（Illusion of Explanatory Depth）", "理由列举 vs 逐步运转机制拆解", "知识共同体（Community of Knowledge）与外部搜索错位借用"], "sources": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901/", "https://www.psychologicalscience.org/news/releases/extreme-political-attitudes-may-stem-from-an-illusion-of-understanding.html", "https://www.apa.org/pubs/journals/releases/xge-0000070.pdf", "https://www.psychologicalscience.org/news/releases/believing-that-others-understand-helps-us-feel-that-we-do-even-when-we-dont.html"], "quiz": [{"num": 1, "question_id": "Q1", "label": "机制辨析", "stem": "在耶鲁团队的经典实验与后续政治政策实验里，关于「解释深度错觉」最精准的表述是哪一项？", "options": [{"letter": "A", "text": "人类对所有类型的知识都存在同样严重的盲目高估——无论是背首都名称、复述电影剧情，还是解释抽水马桶运转原理，T1→T2 的信心下滑幅度完全相同。"}, {"letter": "B", "text": "解释深度错觉主要针对**因果运转机制**，因为“操作熟悉”和“外部提示”遮住了中间断层；而想戳破它，逼人**列举支持理由（为什么）**无效，必须逼人**逐步写清运转机制（怎么做）**。"}, {"letter": "C", "text": "只要把复杂政策改成大白话口号，受试者就能立刻意识到自己其实并不懂其中的财政与激励传导机制，从而降低立场极端度。"}, {"letter": "D", "text": "人们高估自己对复杂系统的理解，唯一原因是智商不足或记忆力衰减，跟外部搜索工具以及身边有没有专家完全无关。"}], "answer": "B", "explanation": "精确命中本期两项核心实证结论：① Rozenblit & Keil (2002) 的对照组证明，解释深度错觉在**因果运转机制**（如机械装置内部原理）上远比事实、流程与叙事知识显著，因为功能熟悉与外部环境提示掩盖了因果断层；② Fernbach et al. (2013) 的实验 2 证明，逼人列举支持立场的**理由（reasons）**无法戳破幻觉，反而强化固有偏见，唯有逼人写出**逐步运转机制（mechanistic explanation）**才会迫使大脑暴露空白并降温立场。"}, {"num": 2, "question_id": "Q2", "label": "陌生场景迁移", "stem": "一家连锁零售企业准备上线一套“区域门店动态调价系统”。立项会上，项目负责人自信地展示了行业大厂的成功截图，说“算法团队那边早就搞透了，我这边随时能拉他们进群”，并一口气列了 5 条支持理由（提毛利、去库存、跟对手抢客、减少人工改价、数据更透明）。全员鼓掌通过。结果上线第一周，某个雨季节点触发库存异常联动，高周转爆款被连续自动降价清仓，门店负责人却没人说得清规则里哪一环触发了哪一环。 结合本期底层机制，以下哪一项最准确地诊断了这次翻车，并给出了**当下最有效**的破局动作？", "options": [{"letter": "A", "text": "翻车是因为没请行业大厂顾问来现场背书；最有效动作是在下一次立项会上请顾问再多列 10 条“为什么动态调价值得做”的成功理由。"}, {"letter": "B", "text": "翻车是因为零售团队天生不该碰算法黑盒；最有效动作是要求所有门店店长脱产半年学习微积分和定价算法源码。"}, {"letter": "C", "text": "翻车是因为团队同时中了“知识共同体错位借用”（觉得算法团队懂、随时能拉群 = 自己懂了）和“列理由替代拆机制”两个陷阱；最有效动作是暂停全量上线，要求负责人在白纸上不看演示稿、从第 1 步到最后 1 步画出雨季低流量/低库存边缘情形下的价格触发因果链。"}, {"letter": "D", "text": "翻车纯粹是雨季天气异常导致的不可抗力；最有效动作是把动态调价算法原封不动维持现状，只加大对门店店长执行延迟的扣罚力度。"}], "answer": "C", "explanation": "把本期两个核心机制准确迁移到了从未出现过的“零售动态调价”场景：① “算法团队早就搞透了、随时拉群”精准对应 Sloman & Rabb (2016) 的**知识共同体错位借用**（把外部专家可及性误算成业务决策团队自身的理解）；② “一口气列 5 条支持理由”精准对应 Fernbach et al. (2013) 中无法刺穿错觉的**理由枚举**。最有效破局动作就是关掉 PPT、暂停扩张，逼责任人白纸拆解**异常边缘情形下的逐环触发因果链**。"}, {"num": 3, "question_id": "Q3", "label": "边界条件识别", "stem": "下面 4 种真实工作场景中，**哪一种最不需要**强迫自己打开黑盒、把每一步底层运转机制都学透拆清？", "options": [{"letter": "A", "text": "创业者准备签署一份涉及“三层境外架构 + 业绩对赌自动稀释”的不可逆融资协议，仅听朋友说“大律所都常用这模板，放心签就行”。"}, {"letter": "B", "text": "企业运营主管每天用成熟的云端邮箱和电子日历发通知、排会议（接口稳定、低风险、完全可逆，且没有任何改造底层代码的打算）。"}, {"letter": "C", "text": "供应链总监打算把原本跑顺的“单一区域仓配规则”直接复制到税制与旺季波峰完全不同的新国家市场，并准备裁掉当地一半备用运力。"}, {"letter": "D", "text": "工程团队要手动修改一个多模块耦合的计费系统参数，以应对一个过去五年从没出现过的促销叠加例外场景。"}], "answer": "B", "explanation": "本期硬边界明确指出，**认知分工是人类最强外挂**——当工具或系统**接口稳定、低风险、完全可逆、你只做标准使用而不改造底层或押上身家**时，安心将其保留为黑盒才是最高效理性的选择。日常使用成熟云端邮箱和日历排会正是典型安全黑盒场景。"}]}, {"episode": "EP005", "title": "EP005｜为什么越是“风平浪静、稳赚不赔”的好日子，越容易突然爆雷？（金融不稳定假说）", "description": "某个行业连续五年风平浪静、零违约，借钱的人胆子越来越大，放贷的模型也跟着放松标准；结果风向稍微转冷一点，最先倒下的往往不是平时经营稀烂的小作坊，而是前几年扩张最猛、看着最稳的明星企业。\n\n我们总习惯把崩溃怪罪给“飞来的黑天鹅”。但经济学家海曼·明斯基早在 1992 年就给出了一个刺耳得多的结论：系统根本不需要外部陨石撞击——长时间的稳定与繁荣，本身就会从内部催生脆弱。\n\n这期是难度升档 L2 后的首期实践，我们依然严守“零公式、只讲透一个规律”，带你沿着「稳健档 → 滚债档 → 悬空档」三级台阶，结合美联储官方档案里的两个震撼案例——两位诺奖得主坐镇、30:1 杠杆单月亏掉 44% 的 LTCM 险情，以及 2007–2010 年美国次贷危机里的“亏损螺旋”——彻底拆穿二阶反馈如何把好日子变成火药桶，并带走 3 个明天就能用来做现金流与供应链排查的“反稳态自检”，外加 1 条防止恐慌教条的硬边界。\n\n本期金句\n- 「外部那颗小石子只是导火索，真正把火药桶堆满的，恰恰是前面那几年风平浪静的好日子。」\n- 「决定你能不能穿过周期的，从来不是好日子持续了几年，而是地板下面垫了多厚的股权与现金流。」\n\n核验参考来源\n- Hyman P. Minsky (1992), *The Financial Instability Hypothesis*, Working Paper No. 74, Levy Economics Institute of Bard College\n- Janet L. Yellen (2009), *A Minsky Meltdown: Lessons for Central Bankers*, *FRBSF Economic Letter* 2009-15 (Federal Reserve Bank of San Francisco)\n- Michael Fleming & Weiling Liu, *Near Failure of Long-Term Capital Management*, Federal Reserve History\n- John V. Duca, *Subprime Mortgage Crisis (2007–2010)*, Federal Reserve History", "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep005/EP005.mp3", "duration_sec": 888, "duration_str": "14:48", "date": "2026-12-26", "domain_id": "macro_trade_finance", "domain_label": "宏观金融与全球供应链", "level": "L2", "concepts": ["金融不稳定假说（Financial Instability Hypothesis）", "对冲型 / 投机型 / 庞氏型三档现金流融资结构", "稳态反噬二阶反馈与亏损螺旋（Loss Spiral）"], "sources": ["https://www.levyinstitute.org/pubs/wp74.pdf", "https://www.frbsf.org/research-and-insights/publications/economic-letter/2009/05/minsky-central-bank-asset-price-bubbles/", "https://www.federalreservehistory.org/essays/ltcm-near-failure", "https://www.federalreservehistory.org/essays/subprime-mortgage-crisis"], "quiz": [{"num": 1, "question_id": "Q1", "label": "机制辨析（分清现金流档位与“稳态反噬”触发链）", "stem": "一家做跨境贸易配套服务的企业，连续五年营收稳定、从没逾期过一笔款。第五年底，管理层觉得“这行太稳了”，于是做了两件事：一是把账上积累的自有留存利润分红抽走一半；二是新借一批一年期短期周转贷，投进一个三年后才能慢慢回本的海外仓项目。眼下，公司日常经营现金流**勉强够付贷款利息，但每次一年期贷款到期，都必须靠银行续新债才能把本金顶过去**。 按明斯基的“金融不稳定假说”，对这家公司当前状态与成因**最准确**的判断是哪一项？", "options": [{"letter": "A", "text": "它仍处于稳健档（对冲型），因为只要没有发生逾期且行业过去五年零违约，抽走一半留存利润只是正常的资本效率优化。"}, {"letter": "B", "text": "它已滑入滚债档（投机型），并且正在主动放大脆弱性——连续顺利麻痹了风险感知，抽薄自有资本缓冲又叠加了“短贷长投”，一旦银行续贷窗口收紧或利率小幅抬升，它就会迅速跌向悬空档。"}, {"letter": "C", "text": "它已属于典型的庞氏悬空档，因为只要企业手里存在任何一年期短期银行贷款，就必然连日常利息都付不起。"}, {"letter": "D", "text": "真正决定它会不会出事的唯一因素是未来海外仓的估值能不能继续涨，和“短期贷款能不能顺利续上”以及“自有资本厚不厚”没有任何关系。"}], "answer": "B", "explanation": "题干明确给出两个硬特征：① 经营现金流**勉强够付利息、但不够偿还到期本金**，必须靠银行续新债顶过去——这正是明斯基定义的第二级**滚债档（投机型融资 / Speculative Finance）**，而非第一级稳健档，也尚未滑到“连利息都不够付”的第三级庞氏悬空档；② 连续五年零违约让管理层主动分红抽走一半自有留存利润（类似 LTCM 1997 年底未缩仓却退回资本），同时叠加短期借款投入长期资产，把原本稳健的现金流结构主动推向续贷依赖与期限错配。"}, {"num": 2, "question_id": "Q2", "label": "陌生场景迁移（识别“亏损螺旋”与二阶踩踏）", "stem": "某热门商圈连续十年铺面租金和商铺估值稳步上涨。最近三年，一批连锁商户扩张过猛：日常卖货净利润已经**连贷款利息都覆盖不住**，主要靠“每年拿涨出来的商铺估值向银行多抵押一笔钱”来付息并继续开新店；给它们放贷的几家银行则认为过去十年从未亏过钱，于是普遍放宽了抵押率。今年商圈总客流仅**小幅下降 8%**、银行略微收紧续贷标准，街区却立刻爆发了连环甩卖转让，转手价越砸越低，连几家平时客流还过得去、但同样高抵押扩店的邻店也被拖进资金链断裂。 如果你是该商圈背后的风险排查负责人，下面哪种诊断与应对思路**最符合**本期核心原理？", "options": [{"letter": "A", "text": "街区崩盘纯粹是被“客流下降 8%”这只外部黑天鹅砸垮的；只要帮商户熬过这个淡季，大家继续靠提高商铺抵押估值借钱付息，系统就会自动恢复永久稳定。"}, {"letter": "B", "text": "只要每家放贷银行各自在第一时间抢先抽贷、把抵押商铺全部挂牌急卖，就能零损失全身而退，不会对整条街的铺面价格产生任何反向影响。"}, {"letter": "C", "text": "这条街早在涨势最稳的几年里就已大面积滑向依赖资产涨价续命的悬空结构，且商户与银行风险高度同向叠加；8% 的微跌只是导火索，真正放大灾难的是“被迫同向甩卖 → 估值再跌 → 净值缩水 → 更多强平”的亏损螺旋。止损排查必须先切断强平踩踏并测算各店剥离涨价预期后的真实经营现金流，而非只盯着过去十年的零违约曲线。"}, {"letter": "D", "text": "问题完全在于单个小店老板品德不好、故意恶意违约，只要对商户提高违约金惩罚标准，铺面估值就会立刻停止下跌、资金链自动恢复。"}], "answer": "C", "explanation": "场景精准对应了明斯基第二定理与耶伦（2009）复盘的“亏损螺旋”：连涨十年 → 风险感知变钝、银行放宽抵押率 → 大批商户滑入连利息都靠资产重估再融资覆盖的悬空档（且全街高度同向押注）。此时客流仅微跌 8% 只是点燃引线的火柴，真正炸毁整条街的是**所有人被迫同时甩卖 → 估值加速下跌 → 净值缩水触发更多强平**的负反馈螺旋。排查风险必须看清结构同向性与剥离涨价预期后的真实经营现金流。"}, {"num": 3, "question_id": "Q3", "label": "边界条件识别（防止把“稳定”教条化为“必爆雷”）", "stem": "任何规律都有适用边界。下面四种情形中，**哪一种最不符合明斯基“稳定孕育脆弱 → 亏损螺旋”的爆发机制，不应被机械判断为“好日子太久、马上要爆雷”**？", "options": [{"letter": "A", "text": "一家资产管理机构靠连续四年超高业绩吸引资金后，主动退回部分资本金、把杠杆拉到 30:1，押注历史统计上“几乎不可能同时走阔”的微小价差回归。"}, {"letter": "B", "text": "一家制造企业连续六年盈利平稳，但坚持不碰短期滚债与跨周期投机，自有股东资本占比高达 80%，少量长期固定利率贷款的本金与利息均能由日常经营现金流全额覆盖且有充足现金储备，完全不依赖资产涨价或外部续贷维持运转。"}, {"letter": "C", "text": "某地区商业地产连续八年普涨，开发商与买房客普遍借入短期高息资金、假设明年房价必涨，一旦涨势停滞就既付不起利息也无法靠卖房结清借款。"}, {"letter": "D", "text": "多家表面彼此独立的金融机构，其实都把高杠杆资金集中押在同一种依赖持续涨价的打包信贷产品上，且风险评估模型仅参考过去风平浪静时期的优质资产违约率。"}], "answer": "B", "explanation": "明斯基式“稳态孕育危机”爆发，必须叠加高杠杆/期限错配、现金流无法覆盖债务（依赖续贷或资产涨价）、自有缓冲垫被抽薄以及高度同向押注这几个条件。**B 项**虽然连续六年平稳，但股权占比高达 80%、负债极低且为长期固定利率、日常现金流足额覆盖本息、不靠涨价或续贷续命——这正是明斯基定义的稳健结构（对冲型占据绝对主导），完全可以平稳穿越周期，绝不能机械套用“稳定必爆雷”。"}]}, {"episode": "EP004", "title": "EP004｜为什么多修一条捷径、多加一个快车道，反而让所有人更堵？（布雷斯悖论）", "description": "早高峰新修了一条“省 10 分钟的联络近路”，开通头一周爽歪歪，一个月后却把两条原本顺畅的老路一起拖进大堵车；公司好心开了个“一键加急绿色通道”，结果不到两周人人都在加急，专家被彻底淹没，全盘反而比开通道前更慢。\n\n按常识，多给一条路、多开一扇门，就算没帮上大忙，最差也该“维持原样”吧？\n\n这期我们只讲透一个极反直觉、却能立刻改写你看待流程与拥堵方式的规律——「布雷斯悖论（Braess's Paradox）」。从 1990 年纽约封闭 42 街却没等来大堵车的历史现场，到物理学家在波士顿真实路网里算出“各自抢捷径最多多浪费约 30% 时间”的震撼发现，零公式拆穿免费捷径如何吸爆共享瓶颈，并带走 3 个明天就能用上的“反捷径开关”和 1 条防教条边界。\n\n本期金句\n- 「直线思维以为多一个好选择就多一分红利——那只适用于空无一人的赛道；一旦共用会彼此拖慢的瓶颈，每个人的眼下最省事，叠在一起就会踩爆整体。」\n- 「很多团队越来越慢，不是缺通道、缺群组，而是历史攒了太多好心修出来的“免费小桥”。」\n\n核验参考来源\n- Braess, Nagurney & Wakolbinger (2005), *On a Paradox of Traffic Planning*, *Transportation Science* 39(4): 446–450 (DOI: 10.1287/trsc.1050.0127)\n- Dietrich Braess Open Access English Translation PDF (Ruhr-Universität Bochum)\n- Youn, Gastner & Jeong (2008), *The Price of Anarchy in Transportation Networks: Efficiency and Optimality Control*, *Physical Review Letters* 101(12), 128701 (arXiv:0712.1598)\n- Wikipedia: *Braess's paradox* (Stuttgart 1969, NYC 42nd Street 1990 & NYT Dec 25, 1990)", "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep004/EP004.mp3", "duration_sec": 1331, "duration_str": "22:11", "date": "2026-12-25", "domain_id": "complex_systems", "domain_label": "复杂系统与二阶效应", "level": "L1", "concepts": ["布雷斯悖论（Braess's Paradox）", "局部最优与系统拥堵的二阶效应", "共享瓶颈吸流与系统死锁"], "sources": ["https://ideas.repec.org/a/inm/ortrsc/v39y2005i4p446-450.html", "https://homepage.ruhr-uni-bochum.de/Dietrich.Braess/Paradox-BNW.pdf", "https://arxiv.org/abs/0712.1598", "https://en.wikipedia.org/wiki/Braess%27s_paradox"], "quiz": [{"num": 1, "question_id": "Q1", "label": "机制辨析（破除直觉误区）", "stem": "一家公司的客服与法务支持团队原本分成 A、B 两个常规组各自处理日常工单，流转还算稳定。主管好心新增了一个**无门槛、免费开放的“一键直通负责人加急通道”**，员工只要觉得自己这单急就能点。一个月后，全公司工单平均处理耗时反而比之前慢了将近一倍；奇怪的是，虽然大家都觉得变慢了，却没有哪个员工愿意自己先放弃使用加急按钮。 按本期核心原理，下面哪一项**最准确**地解释了这个现象？", "options": [{"letter": "A", "text": "加急按钮设计得还不够醒目，只要再多开一个直通总监的免费加急按钮，拥堵就会自动分流。"}, {"letter": "B", "text": "每位员工都按自己手头这一单的“眼下最快”做决定，纷纷涌入原本共享且免费的新瓶颈，把原本分散的流量集中挤爆，导致整体变慢，且单个员工率先退出反而更吃亏。"}, {"letter": "C", "text": "这一定是因为员工在故意摸鱼拖延，只要把常规组的工作时长纳入严厉罚款 KPI，加急通道的拥堵就会立刻消失。"}, {"letter": "D", "text": "多给一个快捷入口从逻辑上不可能让平均速度变慢，出现慢一倍一定只是因为本月工单总量翻倍了。"}], "answer": "B", "explanation": "这精准复刻了布雷斯悖论在组织协作中的完整机制：① 每个人站在自己的工单视角算的都是理性账（走免费加急口最省事）；② 资源（负责人注意力）是**越多人挤越慢的共享瓶颈**，大家涌入后把原本 A、B 两组分散的压力吸到同一处；③ 系统一旦锁死在“人人都慢”的僵局里，单个员工率先退回常规队列反而会让自己这一单更慢，所以靠“自觉退让”无法打破。"}, {"num": 2, "question_id": "Q2", "label": "陌生场景迁移（系统设计与排错）", "stem": "某城市早高峰原本有南、北两条平行跨江大桥（A 桥、B 桥），各自承载一半车流，通行还算顺畅。后来市政部门为了“方便大家抄近道”，修建了一条连接 A 桥上桥口与 B 桥下桥口的**免费快速联络引桥**。开通一个月后，高峰期全城平均过江时间不降反升，两座大桥的引道双双严重拥堵。 作为系统优化顾问，下面哪一项方案**最符合**本期核心原理、最有可能打破这个僵局？", "options": [{"letter": "A", "text": "保留联络引桥免费开放，但在路口挂横幅大张旗鼓呼吁每位司机发扬风格、主动少走引桥。"}, {"letter": "B", "text": "把这条免费联络引桥直接从两车道拓宽成双向八车道，反正道路更宽永远不可能更堵。"}, {"letter": "C", "text": "评估在早高峰封闭该联络引桥（或对通行引桥设置限流、配额门槛），打断“人人扎堆抢用同一瓶颈”的锁死局面，让车流重新均匀分散回 A、B 两条主路。"}, {"letter": "D", "text": "在 A 桥和 B 桥之间再多修三条同样免费敞开的联络引桥，给司机提供更充分的自由选择。"}], "answer": "C", "explanation": "在已经发生布雷斯悖论的网络中，破局的核心是**打破“人人同时抢用免费捷径”的反馈回路**——无论是高峰期封闭联络引桥（做减法），还是通过限流、配额或收费抬高捷径的使用门槛，本质都是让流量重新均匀分散回原本各扛一半压力的主路线。"}, {"num": 3, "question_id": "Q3", "label": "边界条件识别（防止教条滥用）", "stem": "任何规律都有适用边界。下面哪一种情形下，**“关闭/删掉一条通道反而让整体更快”的布雷斯悖论通常不适用，贸然关闭只会让情况直接恶化**？", "options": [{"letter": "A", "text": "某海岛与大陆之间仅靠**唯一一座**两车道跨海大桥连通，目前早高峰排队已排到两公里外，且没有任何轮渡、海底隧道或第二条路线可以分流。"}, {"letter": "B", "text": "某大型科技园区内原本有三条互不干扰的平行主车道，自从在中间加开了一条免费贯穿广场的短捷径后，早高峰进出园区总耗时反而显著拉长。"}, {"letter": "C", "text": "某企业研发中心新增了多个“无门槛跨部门快闪群”，每个人遇事都把同一批核心专家拉群求快，结果专家被同时淹没、所有项目同步延期。"}, {"letter": "D", "text": "某后端系统原本由两条独立服务链路均衡分担请求，新增了一个默认优先转发的免费中转快捷节点后，高峰期两条链路的关键数据库连接被同时挤满拖慢。"}], "answer": "A", "explanation": "布雷斯悖论成立的前提之一，是**系统原本存在多条尚可分流的替代路径，而新捷径把大家重新吸到同一处共享瓶颈上**。海岛连大陆只有唯一一座跨海大桥、没有任何替代分流路径时，拥堵源于单纯的“绝对供给不足”，此时关闭大桥只会直接中断交通、造成彻底瘫痪，绝不能套用“拆路变快”。"}]}, {"episode": "EP003", "title": "EP003｜为什么看别人踩坑一眼看穿，轮到自己拍板却总翻车？（局外人视角）", "description": "听朋友聊开店、聊装修、聊新项目预算时，你两分钟就能一眼看出他过于乐观；可一旦轮到自己定排期、接复杂项目，明明把每一步都拆得严丝合缝，最后却照样超期翻车。\n\n明明是同一个脑子，为什么换个座位，预判准度就断崖式下跌？\n\n这期我们只讲透一个极其反直觉却超级好用的决策工具——卡尼曼提出的「内部视角 vs. 局外人视角」。从卡尼曼本人编教材从 2 年拖到 8 年的亲身打脸，到预算从 700 万澳元一路飙到 1.02 亿澳元的悉尼歌剧院，拆穿大脑“把计划拆得越细、越容易忽略未知意外”的陷阱，并带走 3 个明天就能用上的冷静校准动作。\n\n本期金句\n- 「内部视角用来做“执行拆解”，局外人视角才配用来做“成败与耗时预测”。」\n- 「单个意外不可预测，但“复杂项目必有意外”本身，恰恰是最稳定的统计学常态。」\n\n核验参考来源\n- Lovallo & Kahneman (2003), *Delusions of Success*, Harvard Business Review\n- Bent Flyvbjerg (2006), *From Nobel Prize to Project Management: Getting Risks Right*, arXiv:1302.3642\n- Buehler, Griffin & Ross (1994), *Exploring the \"Planning Fallacy\"*, JPSP (DOI: 10.1037/0022-3514.67.3.366)\n- Sydney Opera House Official History (*Our Story*)", "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep003/EP003.mp3", "duration_sec": 1244, "duration_str": "20:44", "date": "2026-12-24", "domain_id": "decision_behavioral", "domain_label": "决策科学与行为经济学", "level": "L1", "concepts": ["内部视角 vs. 局外人视角（Inside View vs. Outside View）", "计划谬误（Planning Fallacy）与护短归因", "基准率与参考类别预测（Reference Class Forecasting）"], "sources": ["https://hbr.org/2003/07/delusions-of-success-how-optimism-undermines-executives-decisions", "https://arxiv.org/abs/1302.3642", "https://doi.org/10.1037/0022-3514.67.3.366", "https://www.sydneyoperahouse.com/our-story"], "quiz": [{"num": 1, "question_id": "Q1", "label": "机制辨析（破除直觉误区）", "stem": "某公司准备上线一款新产品。产品经理花三天把开发、测试、审批拆成了 48 个极细的子任务，逐项估时相加得出“6 周上线”；而刚入职的外部顾问压根没看这 48 个子任务，只调出公司过去 12 个类似新产品的真实上线记录，发现中位数是 14 周，于是判断“大概率需要 12 到 15 周”。产品经理很不服气：“你连我们这次的技术细节都没看，凭什么拿老项目套我们？” 按本期核心原理，下面哪一项**最准确**地点出了产品经理的判断盲区？", "options": [{"letter": "A", "text": "产品经理拆得还不够细，只要把 48 个任务再拆成 200 个小时级任务，误差就会自然消失。"}, {"letter": "B", "text": "产品经理陷入了“内部视角”：把已知流程拆得越细，反而越容易只沿着顺风剧本推演，系统性漏掉事前想不到的结构性意外，并高估“这次与众不同”的程度。"}, {"letter": "C", "text": "顾问忽略了团队能力成长，因此在复杂项目估时上，“内部视角”通常比“局外人视角”更准。"}, {"letter": "D", "text": "只要复盘发现过去那 12 个项目延期主要是因为“临时改需求”“人员请假”等偶发插曲，本次就不必参考历史中位数。"}], "answer": "B", "explanation": "这正是卡尼曼与比勒揭示的“内部视角 + 计划谬误”核心机制。沿着内部步骤不断细分，只能优化“已知步骤的加总”，却永远无法把**事前不可预见的意外（未知的未知）**加进去，反而还会因为计划看起来无比详尽，制造出虚假的控制感与确定性错觉。"}, {"num": 2, "question_id": "Q2", "label": "陌生场景迁移（商业决策实操）", "stem": "一家国内成熟企业准备首次切入一个全新的海外细分市场，业务团队交了一份极其详尽的商业计划书，测算“第一年即可实现盈亏平衡”。老板要求团队先用“局外人视角”做一次冷静校准。 下面哪一项动作**真正属于**“局外人视角”，而不是换了件马甲的“内部视角”？", "options": [{"letter": "A", "text": "让财务总监把计划书里每一条毛利率、获客成本公式从头到尾重算一遍，确认没有计算错误。"}, {"letter": "B", "text": "召集核心骨干开两天头脑风暴，把大家能想到的 15 个内部执行风险列成表格并写好预案。"}, {"letter": "C", "text": "搜集过去 5 年里体量相近的同行首次进入类似海外市场的真实案例，统计它们实现盈亏平衡的耗时分布与中途退出比例，先以此定基准线，再按自身硬优势小幅微调。"}, {"letter": "D", "text": "让项目负责人签下军令状，把“第一年盈亏平衡”拆成季度硬 KPI 并与年终奖强挂钩。"}], "answer": "C", "explanation": "局外人视角的核心特征只有一条——**跳出当前个案本身，引入外部同类对象的历史结果统计分布（基准率）作为预测锚点**，再结合硬证据微调。"}, {"num": 3, "question_id": "Q3", "label": "边界条件识别（防止教条滥用）", "stem": "任何认知工具都有适用边界。下面哪一种情形下，**直接套用历史“局外人基准率”最容易严重失真、必须重新界定参考类别或大幅修正**？", "options": [{"letter": "A", "text": "某中型企业第一次做跨部门 ERP 系统上线，管理层觉得自己准备得比同行更充分，想压低工期预算。"}, {"letter": "B", "text": "某城市筹建一条地质与常规技术路线都相似的新地铁线路，需要评估造价和工期风险。"}, {"letter": "C", "text": "某作者计划写一本专业书，虽然自己过去三次出书都延期一年以上，但他相信这次空余时间更多。"}, {"letter": "D", "text": "一项颠覆性的底层新技术刚刚成熟并落地，彻底改写了该类任务的生产方式与成本结构，导致历史同类案例与当下已不再属于同一个“参考类别”（参考类发生结构性断裂）。"}], "answer": "D", "explanation": "局外人视角（参考类别预测）成立的前提，是**当前任务与历史样本属于同一个统计总体（可比参考类）**。一旦底层范式或生产函数发生根本性跃迁（结构性断裂），旧样本的基准率就失去了同质性，此时生搬硬套旧均值会系统性高估旧约束、低估新可能，必须重新划定参考类或结合新范式下的首批实证样本做校准。"}]}, {"episode": "EP002", "title": "EP002｜为什么把活交给 AI 或助手，你反而更累、更怕出大错？（自动化悖论）", "description": "把初稿交给 AI 几分钟写完、开车打开辅助驾驶、出门全程开导航——明明最累最重复的 90% 都被机器接管了，为什么真轮到你审核签字或者突然接管方向盘时，反而觉得心里发毛、比全程自己干还耗神？\n\n这一期我们只讲透一个 40 多年前就写好的规律——自动化悖论（Ironies of Automation），零公式、全靠真实画面聊明白：\n- 为什么工具平时越靠谱、前 20 次都对，你在第 21 次就越容易沦为只点“同意”的橡皮图章？\n- 天天用导航为什么会让人“掉出回路”？以前觉得繁琐的中间过程，到底在帮你练什么？\n- 2009 年法航 447 航班的 4 分钟悲剧，为什么逼着全球民航规定飞行员必须定期“手动降落”？\n- 日常用 AI 和带团队时，哪 3 个极简动作能让你稳稳站在自动化上面，而不是被它反噬？\n\n\n核心概念卡\n- 自动化悖论（Ironies of Automation）：系统越自动化，人剩下的常规操作越少，但留给人的极端异常判断反而越难；与此同时，人因为长期不练手，救火能力也在悄悄退化。\n- 掉出回路（Out-of-the-loop）：跳过了中间的推导和执行过程，导致大脑失去了对全局状态的实时感知和“手感”。\n\n\n听后思考\n回想最近一周，有没有哪件事交给 AI 或别人做，表面上省了时间，最后审核时反而心里没底？在你的核心工作里，哪一环是必须定期保留“手动降落手感”的？", "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep002/EP002.mp3", "duration_sec": 1077, "duration_str": "17:57", "date": "2026-12-24", "domain_id": "ai_tech_economics", "domain_label": "AI 底层演进与组织经济学", "level": "L1", "concepts": ["自动化悖论（Ironies of Automation）", "掉出回路（Out-of-the-loop）", "监控疲劳（Vigilance Decrement）"], "sources": [], "quiz": []}, {"episode": "EP001", "title": "EP001｜为什么把规则写得越严，有时反而招来最差的对手？（机制设计与激励相容）", "description": "遇到漏洞把合同写得更严、把违约金定得更高、把考勤管得更死——为什么很多时候结果恰恰相反，最靠谱的合作伙伴和员工先走了，留下的反而是最不怕违约的“表演型选手”？\n\n这一期我们借助维果茨基「最近发展区」的跨学科视角，从商事博弈跨进诺贝尔经济学奖级的**机制设计（Mechanism Design）**与**演化生物学**：\n- 18 世纪英国押运囚犯，为什么只改了合同里一句话，就把死亡率从 30%+ 压到 1% 以下？\n- 维克里「第二价格密封拍卖」为什么看似少收钱，却用数学逼着每个精明对手老实报出真实底价？\n- 商事僵局里的“德州枪战条款”为什么像分蛋糕一样优雅，又在什么条件下会瞬间失效？\n- 孔雀累赘的大尾巴，怎么帮我们分清商业世界里的“廉价承诺”和“不可伪造信号”？\n\n\n核心概念卡\n- **激励相容（Incentive Compatibility）**：不靠道德约束，让自利的参与者为了自身利益最大化，主动做出符合整体目标的选择。\n- **逆向选择（Adverse Selection）**：规则或定价把优质方劝退，留下的全是高风险对手。\n- **筛选机制（Screening）与障碍原理（Handicap Principle）**：用“好人低成本可跨过、坏人装不起”的门槛替代纸面廉价威慑。\n\n\n听后思考\n回看你最近经手的一份规则或合作安排：它是在挡住坏人，还是在无意中把好人劝退了？有没有办法把它改写成一个“按活人下船付费”的结构？", "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep001/EP001.mp3", "duration_sec": 849, "duration_str": "14:09", "date": "2026-12-24", "domain_id": "game_theory_mechanism", "domain_label": "博弈论与机制设计", "level": "L2", "concepts": ["激励相容（Incentive Compatibility）", "逆向选择与筛选机制（Screening）"], "sources": [], "quiz": []}];
+    let activeDomain = 'all';
+    let searchQuery = '';
+    const rates = [1.0, 1.25, 1.5, 2.0];
+    let rateIdx = 0;
+
+    const audio = document.getElementById('audio-el');
+    const pTitle = document.getElementById('p-title');
+    const pToggle = document.getElementById('p-toggle');
+    const pRange = document.getElementById('p-range');
+    const pCur = document.getElementById('p-cur');
+    const pDur = document.getElementById('p-dur');
+    const pRate = document.getElementById('p-rate');
+
+    function fmt(sec) {
+      if (!isFinite(sec) || sec < 0) return '00:00';
+      const s = Math.floor(sec);
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+    }
+
+    function esc(s) {
+      return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    function playEpisode(ep) {
+      if (audio.src !== ep.audio_url) {
+        audio.src = ep.audio_url;
+      }
+      pTitle.textContent = ep.title;
+      audio.playbackRate = rates[rateIdx];
+      audio.play().catch(() => {});
+    }
+
+    pToggle.addEventListener('click', () => {
+      if (!audio.src && EPISODES.length) { playEpisode(EPISODES[0]); return; }
+      if (audio.paused) audio.play().catch(() => {}); else audio.pause();
+    });
+    document.getElementById('p-back').addEventListener('click', () => { audio.currentTime = Math.max(0, (audio.currentTime || 0) - 15); });
+    document.getElementById('p-fwd').addEventListener('click', () => { audio.currentTime = Math.min(audio.duration || 0, (audio.currentTime || 0) + 15); });
+    pRate.addEventListener('click', () => {
+      rateIdx = (rateIdx + 1) % rates.length;
+      audio.playbackRate = rates[rateIdx];
+      pRate.textContent = rates[rateIdx].toFixed(2).replace(/\.00$/, '.0') + 'x';
+    });
+    audio.addEventListener('play', () => { pToggle.textContent = '暂停'; });
+    audio.addEventListener('pause', () => { pToggle.textContent = '播放'; });
+    audio.addEventListener('timeupdate', () => {
+      pCur.textContent = fmt(audio.currentTime);
+      pDur.textContent = fmt(audio.duration);
+      if (audio.duration) pRange.value = String((audio.currentTime / audio.duration) * 100);
+    });
+    pRange.addEventListener('input', () => {
+      if (audio.duration) audio.currentTime = (Number(pRange.value) / 100) * audio.duration;
+    });
+
+    document.getElementById('copy-rss-btn').addEventListener('click', async () => {
+      const tip = document.getElementById('copy-tip');
+      try {
+        await navigator.clipboard.writeText(RSS_URL);
+        tip.textContent = '已复制 RSS 地址，去小宇宙「导入 RSS」粘贴即可';
+      } catch (e) {
+        tip.textContent = RSS_URL;
+      }
+    });
+
+    function renderList() {
+      const list = document.getElementById('ep-list');
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = EPISODES.filter(ep => {
+        if (activeDomain !== 'all' && ep.domain_id !== activeDomain) return false;
+        if (!q) return true;
+        const hay = [ep.episode, ep.title, ep.description, ep.domain_label, ...(ep.concepts || [])].join(' ').toLowerCase();
+        return hay.includes(q);
+      });
+      if (!filtered.length) {
+        list.innerHTML = '<div class="ep-card"><p style="margin:0;color:var(--ink-muted);">没有匹配的单集，试试清空筛选条件。</p></div>';
+        return;
+      }
+      list.innerHTML = filtered.map((ep, idx) => {
+        const firstPara = (ep.description || '').split(/\n\s*\n/)[0] || '';
+        const conceptsHtml = (ep.concepts || []).map(c => `<span class="concept-chip">${esc(c)}</span>`).join('');
+        const sourcesHtml = (ep.sources || []).length
+          ? `<div style="margin-top:14px;"><strong>核验一手来源链接</strong><ol class="sources-list">${ep.sources.map(u => `<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u)}</a></li>`).join('')}</ol></div>`
+          : '';
+        const epKey = esc(ep.episode);
+        const quizBtn = (ep.quiz || []).length
+          ? `<button type="button" class="btn" data-toggle-quiz="${epKey}">防剧透 3 题自测（${ep.quiz.length}题）</button>`
+          : '';
+        const quizHtml = (ep.quiz || []).length
+          ? `<div class="ep-panel" id="quiz-${epKey}" hidden><div class="quiz-block">${ep.quiz.map(item => `
+              <div class="q-item" data-ep="${epKey}" data-q="${item.num}" data-ans="${esc(item.answer)}">
+                <div class="q-head">Q${item.num} · ${esc(item.label)}</div>
+                <div class="q-stem">${esc(item.stem)}</div>
+                <div class="q-opts">${item.options.map(o => `
+                  <button type="button" class="q-opt" data-letter="${esc(o.letter)}">
+                    <span class="q-letter">${esc(o.letter)}.</span>
+                    <span>${esc(o.text)}</span>
+                  </button>`).join('')}</div>
+                <div class="q-exp" hidden>${esc(item.explanation)}</div>
+              </div>`).join('')}</div></div>`
+          : '';
+        return `<article class="ep-card">
+          <div class="ep-top">
+            <div class="ep-meta">
+              <span class="tag tag-accent">${epKey}</span>
+              <span class="tag">${esc(ep.domain_label)}</span>
+              <span class="tag tag-warm">${esc(ep.level)}</span>
+              <span class="tabular">${esc(ep.date)}</span>
+              <span class="tabular">时长 ${esc(ep.duration_str)}</span>
+            </div>
+          </div>
+          <h2 class="ep-title">${esc(ep.title)}</h2>
+          <p class="ep-summary">${esc(firstPara)}</p>
+          ${conceptsHtml ? `<div class="concept-row">${conceptsHtml}</div>` : ''}
+          <div class="ep-actions">
+            <button type="button" class="btn btn-primary" data-play="${epKey}">立即收听</button>
+            <button type="button" class="btn" data-toggle-notes="${epKey}">展开 Show Notes 与论文</button>
+            ${quizBtn}
+            <a class="btn" href="${esc(ep.audio_url)}" download>下载 MP3</a>
+          </div>
+          <div class="ep-panel" id="notes-${epKey}" hidden>
+            <pre class="shownotes-pre">${esc(ep.description)}</pre>
+            ${sourcesHtml}
+          </div>
+          ${quizHtml}
+        </article>`;
+      }).join('');
+    }
+
+    document.getElementById('ep-list').addEventListener('click', (e) => {
+      const playBtn = e.target.closest('[data-play]');
+      if (playBtn) {
+        const ep = EPISODES.find(x => x.episode === playBtn.dataset.play);
+        if (ep) playEpisode(ep);
+        return;
+      }
+      const notesBtn = e.target.closest('[data-toggle-notes]');
+      if (notesBtn) {
+        const panel = document.getElementById('notes-' + notesBtn.dataset.toggleNotes);
+        if (panel) panel.hidden = !panel.hidden;
+        return;
+      }
+      const quizBtn = e.target.closest('[data-toggle-quiz]');
+      if (quizBtn) {
+        const panel = document.getElementById('quiz-' + quizBtn.dataset.toggleQuiz);
+        if (panel) panel.hidden = !panel.hidden;
+        return;
+      }
+      const optBtn = e.target.closest('.q-opt');
+      if (optBtn) {
+        const qBox = optBtn.closest('.q-item');
+        const ans = qBox.dataset.ans;
+        const chosen = optBtn.dataset.letter;
+        qBox.querySelectorAll('.q-opt').forEach(b => {
+          b.classList.remove('correct', 'wrong');
+          if (b.dataset.letter === ans) b.classList.add('correct');
+          else if (b === optBtn && chosen !== ans) b.classList.add('wrong');
+        });
+        const exp = qBox.querySelector('.q-exp');
+        if (exp) exp.hidden = false;
+      }
+    });
+
+    document.getElementById('domain-pills').addEventListener('click', (e) => {
+      const pill = e.target.closest('.pill');
+      if (!pill) return;
+      activeDomain = pill.dataset.domain;
+      document.querySelectorAll('#domain-pills .pill').forEach(p => p.classList.toggle('active', p === pill));
+      renderList();
+    });
+    document.getElementById('search-input').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderList();
+    });
+
+    renderList();
+  </script>
+</body>
+</html>

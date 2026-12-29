@@ -5,7 +5,7 @@
     <link>https://susssed.github.io/zpd-podcast-feed/</link>
     <language>zh-cn</language>
     <description>基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</description>
-    <lastBuildDate>Tue, 29 Dec 2026 04:41:43 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:12:10 +0800</lastBuildDate>
     <atom:link href="https://susssed.github.io/zpd-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>sukar</itunes:author>
     <itunes:subtitle>在最近发展区，每天向前多想一步</itunes:subtitle>
@@ -25,6 +25,88 @@
     <itunes:category text="Education">
       <itunes:category text="Self-Improvement" />
     </itunes:category>
+    <item>
+      <title>EP010｜全网都在喊“去美元化”，为什么一遇危机资金反而狂冲美债？</title>
+      <description>一边是美债规模膨胀、央行储备里美元占比从本世纪初约 71% 缓降到近年 56%–58%；另一边是全球外汇交易中约 88%–89% 仍有一端挂着美元，且 2020 年 3 月美股四次熔断时，全球资金反而涌向美元，逼得美联储启动峰值约 4490 亿美元的央行互换救火。
+
+这一期我们直接摆开四篇 NBER 核心论文正面交锋，既拆解“为什么短期很难逃”，也拆穿“永远稳如泰山”与“多极一定更稳”这两种单边幻想：
+- 新特里芬困境：全球越渴求安全资产，越推着美元供给扩张，却也在慢慢挤压它的安全余量；
+- Gopinath &amp; Stein 拆出的计价与融资互补：两个非美国家做生意也按美元开票，新兴市场企业因此背上美元债务，危机里抢美元往往是在还债保命；
+- 埃莱娜·雷伊的二元悖论：资本账户只要敞开，浮动汇率也挡不住美联储牵动的全球金融周期；
+- 两道反向拆台：Eichengreen &amp; Flandreau 用 1920–1930 年代央行账本证明美元早在 1920 年代中期就首次超过英镑，所谓“永不松动”站不住脚；而 Farhi &amp; Maggiori 重提的努克斯警告也提醒，缺乏单一锚的多极储备体系未必更安稳。
+
+本期金句
+- 「危机里抢美元的企业和银行，很多时候不是看好美国，而是资产负债表上欠着它的债。」
+- 「国际货币体系最难缠的地方在于：短期逃不开旧锚，长期托不住膨胀，多极切换本身又未必更温柔。」
+
+核验参考来源
+- Gita Gopinath &amp; Jeremy C. Stein (2018), *Banking, Trade, and the making of a Dominant Currency*, NBER WP 24485 — https://www.nber.org/papers/w24485
+- Hélène Rey (2015), *Dilemma not Trilemma: The Global Financial Cycle and Monetary Policy Independence*, NBER WP 21162 — https://www.nber.org/papers/w21162
+- Emmanuel Farhi &amp; Matteo Maggiori (2016/2018), *A Model of the International Monetary System*, NBER WP 22295 — https://www.nber.org/papers/w22295
+- Barry Eichengreen &amp; Marc Flandreau (2008), *The Rise and Fall of the Dollar, or When Did the Dollar Replace Sterling as the Leading International Currency?*, NBER WP 14154 — https://www.nber.org/papers/w14154
+
+听后 3 题自测（不附答案，防剧透）
+Q1｜机制辨析：2020 年 3 月美国本土疫情扩散、美股四次熔断，美元指数却逆势走强，美联储不得不紧急启动最高约 4490 亿美元的央行美元互换。结合本期机制，最合理的解释是？
+A. 非美企业与银行在美元计价下背负美元债，动荡引发回补美元流动性的挤兑需求。
+B. 全球主要央行受布雷顿森林旧约约束，必须按每盎司 35 美元固定汇率持续购入美元。
+C. 多数海外资金认为美国实体经济受冲击较轻，因此将美元视作高弹性成长资产追买。
+D. 浮动汇率国家主动联合拉升美元汇率，意在保护自身出口企业免受大宗商品涨价影响。
+Q2｜陌生场景迁移：一家主营东南亚与拉美出口的制造企业，采购原材料与海运均用美元计价，也在境外银行借入大额美元短贷；近期它把主要客户收款改为当地本币以分散美元风险。它最可能踩进什么暗坑？
+A. 当地客户收到本币发票后通常会提高采购频次，但企业必须为此多缴双边进口关税。
+B. 只要出口目的地实行自由浮动汇率，当地本币在美联储加息周期里通常就会与美元同步走强。
+C. 采购成本和应收货款天然可以对冲汇率波动，即便负债端仍是美元也不会产生现金流缺口。
+D. 收入换成易受周期冲击的本币而负债留在美元，紧缩期易触发严重货币错配与兑付挤压。
+Q3｜边界条件识别：结合 Eichengreen 与 Flandreau 对 1920–1930 年代储备账本的重估，以及 Farhi 与 Maggiori 的多极模型，下列哪项判断最贴合货币霸权演变的真实边界？
+A. 只要贸易发票仍以单一货币计价，该货币在央行储备中的份额就不会在二十年内出现明显松动。
+B. 只要两个大国签署双边本币结算协议，原有主导货币的全球银行融资网络就会在短期内迅速解体。
+C. 储备货币切换可伴随双雄并存与反复拉锯，但多极格局下资金更易切换，未必比单极体系更稳定。
+D. 多极储备货币格局天生消除主权信用挤兑风险，只要降低美元占比就能自动平抑全球金融周期波动。
+作答口令：回复「EP010 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。</description>
+      <itunes:summary>一边是美债规模膨胀、央行储备里美元占比从本世纪初约 71% 缓降到近年 56%–58%；另一边是全球外汇交易中约 88%–89% 仍有一端挂着美元，且 2020 年 3 月美股四次熔断时，全球资金反而涌向美元，逼得美联储启动峰值约 4490 亿美元的央行互换救火。
+
+这一期我们直接摆开四篇 NBER 核心论文正面交锋，既拆解“为什么短期很难逃”，也拆穿“永远稳如泰山”与“多极一定更稳”这两种单边幻想：
+- 新特里芬困境：全球越渴求安全资产，越推着美元供给扩张，却也在慢慢挤压它的安全余量；
+- Gopinath &amp; Stein 拆出的计价与融资互补：两个非美国家做生意也按美元开票，新兴市场企业因此背上美元债务，危机里抢美元往往是在还债保命；
+- 埃莱娜·雷伊的二元悖论：资本账户只要敞开，浮动汇率也挡不住美联储牵动的全球金融周期；
+- 两道反向拆台：Eichengreen &amp; Flandreau 用 1920–1930 年代央行账本证明美元早在 1920 年代中期就首次超过英镑，所谓“永不松动”站不住脚；而 Farhi &amp; Maggiori 重提的努克斯警告也提醒，缺乏单一锚的多极储备体系未必更安稳。
+
+本期金句
+- 「危机里抢美元的企业和银行，很多时候不是看好美国，而是资产负债表上欠着它的债。」
+- 「国际货币体系最难缠的地方在于：短期逃不开旧锚，长期托不住膨胀，多极切换本身又未必更温柔。」
+
+核验参考来源
+- Gita Gopinath &amp; Jeremy C. Stein (2018), *Banking, Trade, and the making of a Dominant Currency*, NBER WP 24485 — https://www.nber.org/papers/w24485
+- Hélène Rey (2015), *Dilemma not Trilemma: The Global Financial Cycle and Monetary Policy Independence*, NBER WP 21162 — https://www.nber.org/papers/w21162
+- Emmanuel Farhi &amp; Matteo Maggiori (2016/2018), *A Model of the International Monetary System*, NBER WP 22295 — https://www.nber.org/papers/w22295
+- Barry Eichengreen &amp; Marc Flandreau (2008), *The Rise and Fall of the Dollar, or When Did the Dollar Replace Sterling as the Leading International Currency?*, NBER WP 14154 — https://www.nber.org/papers/w14154
+
+听后 3 题自测（不附答案，防剧透）
+Q1｜机制辨析：2020 年 3 月美国本土疫情扩散、美股四次熔断，美元指数却逆势走强，美联储不得不紧急启动最高约 4490 亿美元的央行美元互换。结合本期机制，最合理的解释是？
+A. 非美企业与银行在美元计价下背负美元债，动荡引发回补美元流动性的挤兑需求。
+B. 全球主要央行受布雷顿森林旧约约束，必须按每盎司 35 美元固定汇率持续购入美元。
+C. 多数海外资金认为美国实体经济受冲击较轻，因此将美元视作高弹性成长资产追买。
+D. 浮动汇率国家主动联合拉升美元汇率，意在保护自身出口企业免受大宗商品涨价影响。
+Q2｜陌生场景迁移：一家主营东南亚与拉美出口的制造企业，采购原材料与海运均用美元计价，也在境外银行借入大额美元短贷；近期它把主要客户收款改为当地本币以分散美元风险。它最可能踩进什么暗坑？
+A. 当地客户收到本币发票后通常会提高采购频次，但企业必须为此多缴双边进口关税。
+B. 只要出口目的地实行自由浮动汇率，当地本币在美联储加息周期里通常就会与美元同步走强。
+C. 采购成本和应收货款天然可以对冲汇率波动，即便负债端仍是美元也不会产生现金流缺口。
+D. 收入换成易受周期冲击的本币而负债留在美元，紧缩期易触发严重货币错配与兑付挤压。
+Q3｜边界条件识别：结合 Eichengreen 与 Flandreau 对 1920–1930 年代储备账本的重估，以及 Farhi 与 Maggiori 的多极模型，下列哪项判断最贴合货币霸权演变的真实边界？
+A. 只要贸易发票仍以单一货币计价，该货币在央行储备中的份额就不会在二十年内出现明显松动。
+B. 只要两个大国签署双边本币结算协议，原有主导货币的全球银行融资网络就会在短期内迅速解体。
+C. 储备货币切换可伴随双雄并存与反复拉锯，但多极格局下资金更易切换，未必比单极体系更稳定。
+D. 多极储备货币格局天生消除主权信用挤兑风险，只要降低美元占比就能自动平抑全球金融周期波动。
+作答口令：回复「EP010 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。</itunes:summary>
+      <itunes:author>sukar</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>12:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>10</itunes:episode>
+      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
+      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep010/EP010.mp3" length="12275180" type="audio/mpeg" />
+      <guid isPermaLink="false">zpd-podcast-ep010</guid>
+      <pubDate>Wed, 30 Dec 2026 06:12:10 +0800</pubDate>
+    </item>
     <item>
       <title>EP008｜越透明的考核榜单，为什么有时反而逼出最冷血的挑客与甩锅？</title>
       <description>把考核数据晒在阳光下、用透明榜单和强奖金倒逼专业水平，听起来简直天经地义。可上世纪九十年代美国纽约与宾州公开心脏搭桥手术死亡率排行榜后，真实数据却撕成了刺眼的两半：一边是总体风险调整死亡率暴跌 41%、劣质医院流失病人；另一边，芝加哥与斯坦福学者用全美医保大样本扒出，医生为了保排名开始系统性“挑轻拒重”，反而害得危重病人失去及时手术机会、拉低了整体社会福利。
@@ -54,74 +136,6 @@
       <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep008/EP008.mp3" length="20935712" type="audio/mpeg" />
       <guid isPermaLink="false">zpd-podcast-ep008</guid>
       <pubDate>Tue, 29 Dec 2026 04:41:43 +0800</pubDate>
-    </item>
-    <item>
-      <title>【V3对照B·锋锐交锋】EP007｜纽约钻石商靠握手成交，熟人信用网真输给冷合同了吗？（debate长版）</title>
-      <description>本集是 EP007 的 V3 改造试听版 B（NotebookLM `debate + long`，14:06），使用与对照版 A 完全相同的纯中文双源（地中海一手史料 + 纽约钻石交易所/剑桥拆台包）和极简指令，唯一变量是将 NotebookLM 生成模式从 `deep-dive` 切换为 `debate`，方便与原版 EP007（13:20）及对照版 A（19:13）做同题盲听对比。
-
-盲听建议重点对比：
-1. 相比原版 EP007，念稿感和报菜名感是否明显下降；
-2. 相比对照版 A（19 分钟松弛深聊），对照版 B（14 分钟锋锐交锋）是更有活人火药味，还是偏辩论赛腔调。
-
-核验参考来源
-- Lisa Bernstein (1992), *Opting Out of the Legal System: Extralegal Contractual Relations in the Diamond Industry*, *Journal of Legal Studies*, 21(1), 115–157
-- Avner Greif (2012), *The Maghribi Traders: A Reappraisal?*, *The Economic History Review*, 65(2), 445–469
-- Jeremy Edwards &amp; Sheilagh Ogilvie (2008 / 2012), *Contract Enforcement, Institutions and Social Capital: the Maghribi Traders Reappraised*, CESifo Working Paper No. 2254</description>
-      <itunes:summary>本集是 EP007 的 V3 改造试听版 B（NotebookLM `debate + long`，14:06），使用与对照版 A 完全相同的纯中文双源（地中海一手史料 + 纽约钻石交易所/剑桥拆台包）和极简指令，唯一变量是将 NotebookLM 生成模式从 `deep-dive` 切换为 `debate`，方便与原版 EP007（13:20）及对照版 A（19:13）做同题盲听对比。
-
-盲听建议重点对比：
-1. 相比原版 EP007，念稿感和报菜名感是否明显下降；
-2. 相比对照版 A（19 分钟松弛深聊），对照版 B（14 分钟锋锐交锋）是更有活人火药味，还是偏辩论赛腔调。
-
-核验参考来源
-- Lisa Bernstein (1992), *Opting Out of the Legal System: Extralegal Contractual Relations in the Diamond Industry*, *Journal of Legal Studies*, 21(1), 115–157
-- Avner Greif (2012), *The Maghribi Traders: A Reappraisal?*, *The Economic History Review*, 65(2), 445–469
-- Jeremy Edwards &amp; Sheilagh Ogilvie (2008 / 2012), *Contract Enforcement, Institutions and Social Capital: the Maghribi Traders Reappraised*, CESifo Working Paper No. 2254</itunes:summary>
-      <itunes:author>sukar</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>14:06</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>7</itunes:episode>
-      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
-      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep007b/EP007B.mp3" length="13542014" type="audio/mpeg" />
-      <guid isPermaLink="false">zpd-podcast-ep007b</guid>
-      <pubDate>Mon, 28 Dec 2026 23:03:34 +0800</pubDate>
-    </item>
-    <item>
-      <title>【V3对照A·老友深聊】EP007｜纽约钻石商靠握手成交，熟人信用网真输给冷合同了吗？（deep-dive长版）</title>
-      <description>本集是 EP007 的 V3 改造试听版 A（NotebookLM `deep-dive + long`，19:13），用于与原版 EP007（13:20）及对照版 B（`debate + long`，14:06）进行同题盲听对比。
-
-本次 V3 改造做了四处核心调整：
-1. 取消提纲式源稿与 900 字必考清单指令，改为纯中文双源分喂（一手史料档案 + 强反例拆台包），不直灌英文 PDF 以切断翻译腔；
-2. 固定“一线实操/怀疑派 vs 底层机制/历史侦探”老友搭档，冷开场直奔现实反例，严禁 AI 捧哏和“明天开会三招”式收尾；
-3. 增补芝加哥大学法学院 Lisa Bernstein（1992）关于纽约钻石交易所（NYDDC）的一手研究——在曼哈顿 47 街，2,000 名钻石商做数百万美元生意竟靠握手和一句“Mazel u'broche”成交，靠内部仲裁和交易大厅“耻辱墙”全球封杀，集体躲着美国法院走；
-4. 聚焦聊透“熟人圈自证清白税”“剑桥学者 vs 格雷夫正面互撕”以及“企业拆人情换制度的死亡谷”，允许保留真实分歧。
-
-核验参考来源
-- Lisa Bernstein (1992), *Opting Out of the Legal System: Extralegal Contractual Relations in the Diamond Industry*, *Journal of Legal Studies*, 21(1), 115–157
-- Avner Greif (2012), *The Maghribi Traders: A Reappraisal?*, *The Economic History Review*, 65(2), 445–469
-- Jeremy Edwards &amp; Sheilagh Ogilvie (2008 / 2012), *Contract Enforcement, Institutions and Social Capital: the Maghribi Traders Reappraised*, CESifo Working Paper No. 2254</description>
-      <itunes:summary>本集是 EP007 的 V3 改造试听版 A（NotebookLM `deep-dive + long`，19:13），用于与原版 EP007（13:20）及对照版 B（`debate + long`，14:06）进行同题盲听对比。
-
-本次 V3 改造做了四处核心调整：
-1. 取消提纲式源稿与 900 字必考清单指令，改为纯中文双源分喂（一手史料档案 + 强反例拆台包），不直灌英文 PDF 以切断翻译腔；
-2. 固定“一线实操/怀疑派 vs 底层机制/历史侦探”老友搭档，冷开场直奔现实反例，严禁 AI 捧哏和“明天开会三招”式收尾；
-3. 增补芝加哥大学法学院 Lisa Bernstein（1992）关于纽约钻石交易所（NYDDC）的一手研究——在曼哈顿 47 街，2,000 名钻石商做数百万美元生意竟靠握手和一句“Mazel u'broche”成交，靠内部仲裁和交易大厅“耻辱墙”全球封杀，集体躲着美国法院走；
-4. 聚焦聊透“熟人圈自证清白税”“剑桥学者 vs 格雷夫正面互撕”以及“企业拆人情换制度的死亡谷”，允许保留真实分歧。
-
-核验参考来源
-- Lisa Bernstein (1992), *Opting Out of the Legal System: Extralegal Contractual Relations in the Diamond Industry*, *Journal of Legal Studies*, 21(1), 115–157
-- Avner Greif (2012), *The Maghribi Traders: A Reappraisal?*, *The Economic History Review*, 65(2), 445–469
-- Jeremy Edwards &amp; Sheilagh Ogilvie (2008 / 2012), *Contract Enforcement, Institutions and Social Capital: the Maghribi Traders Reappraised*, CESifo Working Paper No. 2254</itunes:summary>
-      <itunes:author>sukar</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>19:13</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>7</itunes:episode>
-      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
-      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep007a/EP007A.mp3" length="18450109" type="audio/mpeg" />
-      <guid isPermaLink="false">zpd-podcast-ep007a</guid>
-      <pubDate>Mon, 28 Dec 2026 23:02:00 +0800</pubDate>
     </item>
     <item>
       <title>EP007｜为什么更省钱的“熟人信用网”，最后反而输给了笨重昂贵的冷冰冰合同？</title>
