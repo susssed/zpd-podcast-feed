@@ -106,5 +106,17 @@
     "guid": "zpd-podcast-ep010",
     "pub_date_iso": "2026-12-30T06:12:10.110004+08:00",
     "pub_date_rfc2822": "Wed, 30 Dec 2026 06:12:10 +0800"
+  },
+  {
+    "episode": "EP011",
+    "episode_num": 11,
+    "title": "EP011｜AI 把成本打掉 90% 后，为什么有时引爆扩招，有时却把行业连根端掉？",
+    "description": "每次聊到 AI 会不会取代工作，“杰文斯悖论”和“ATM 机没消灭银行柜员”总会被拿来当定心丸：效率越高、成本越低，需求就会暴涨、岗位反而更多。\n\n可这组故事只讲了一半。这一期我们把四篇劳动经济学与技术史实证摆上桌，让乐观派和冷水派正面掰扯：\n- 同样是成本暴跌，为什么 1988–2004 年单家网点柜员从约 20 人降到 13 人后，美国银行柜员总数反而微升（David Autor 2015），而 1950 年人口普查登记在册的电梯操作员却被自动电梯单独抹平（James Bessen）？\n- 2024 年诺奖得主 Acemoglu & Restrepo（NBER w25684）提出的「平庸技术（so-so technologies）」：为什么那些只比人便宜一点点、提效有限的自动化，最容易拉低劳动者收入份额？\n- Brynjolfsson、Li 与 Raymond（NBER w31161）追踪逾 5,000 名客服人员发现生成式 AI 让整体提效约 14%–15%、新手提效 34%–35%——可老板拿到这份数据后，真会多招新手吗？五年后的“学徒断梯”又由谁买单？\n\n本期金句\n- 「杰文斯悖论不是无条件护身符——没有被高价压抑的需求弹性，效率提升就会直接缩减岗位。」\n- 「当 AI 把初级员工练手的脏活全部接管，公司省下了几年工资账单，却可能亲手锯断下一代把关人的梯子。」\n\n核验参考来源\n- Daron Acemoglu & Pascual Restrepo (2019), *Automation and New Tasks: How Technology Displaces and Reinstates Labor*, NBER WP 25684 — https://www.nber.org/papers/w25684\n- Erik Brynjolfsson, Danielle Li & Lindsey R. Raymond (2023/2025 QJE), *Generative AI at Work*, NBER WP 31161 — https://www.nber.org/papers/w31161\n- David H. Autor (2015), *Why Are There Still So Many Jobs? The History and Future of Workplace Automation*, *Journal of Economic Perspectives* 29(3) — https://ideas.repec.org/a/aea/jecper/v29y2015i3p3-30.html\n- Blake Alcott (2005), *Jevons' Paradox*, *Ecological Economics* 54(1) — https://ideas.repec.org/a/eee/ecolec/v54y2005i1p9-21.html\n\n听后 3 题自测（不附答案，防剧透）\nQ1｜机制辨析：依阿西莫格鲁与雷斯特雷波的任务框架，为何仅比人工略便宜、提效有限的“平庸自动化”技术（如勉强能用的自助结账或初级语音客服），反而容易拉低劳动者整体收入份额？\nA. 它主要替代高薪专家的核心判断，迫使企业把预算转向大量雇佣基础行政人员。\nB. 它大幅抬高全行业总需求弹性，导致市场扩张速度过快并引发长期的通胀反噬。\nC. 它把企业原本的资本开支压到过低水平，削弱了上下游供应商扩大再生产的意愿。\nD. 它切走了原本由人完成的任务，却没能明显做大总产出或同步创造足量的新任务。\nQ2｜陌生场景迁移：一家中型商事律所把标准化合同初审从 3 小时压至 20 分钟后，打算借低价方案切入过去请不起律师的中小外贸企业市场，而非直接大比例裁撤助理。这一扩张战略得以成立的关键前提是？\nA. 中小企业存在被高费率压抑的需求弹性，且交付链条仍需人类承接谈判与兜底责任。\nB. 律所采购的模型参数规模处于行业前列，就能自然带动存量客户增加数倍签约频次。\nC. 所有同行短期内都不会跟进采用同类工具，让律所能够持续独占效率带来的高毛利。\nD. 律所把基础检索与初审全部转为后台自动运行，就能同步省去所有初级律师的培养成本。\nQ3｜边界条件识别：综合杰文斯悖论、ATM 银行柜员扩张、电梯操作员退场与客服 AI 实证，下列哪一类业务或岗位最难以依靠效率提升来保住总体雇佣规模？\nA. 过去受限于高昂报价而长期未被满足的轻量定制开发与个体化教学咨询类服务。\nB. 规则仍在快速演进、需要持续介入新兴风险评估与跨部门协作协调的治理类岗位。\nC. 机器接管机械检索环节后，从业者能顺势转向高信任维护与复杂博弈决策的服务岗。\nD. 下游总量需求刚性封顶、任务高度标准化且端到端可由机器独立闭环的中间处理岗。\n作答口令：回复「EP011 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。",
+    "audio_url": "https://github.com/susssed/zpd-podcast-feed/releases/download/ep011/EP011.mp3",
+    "duration_sec": 707,
+    "size_bytes": 11317217,
+    "guid": "zpd-podcast-ep011",
+    "pub_date_iso": "2026-12-31T06:10:51.589345+08:00",
+    "pub_date_rfc2822": "Thu, 31 Dec 2026 06:10:51 +0800"
   }
 ]
