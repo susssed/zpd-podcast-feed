@@ -5,7 +5,7 @@
     <link>https://susssed.github.io/zpd-podcast-feed/</link>
     <language>zh-cn</language>
     <description>基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 14:56:16 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:48:23 +0800</lastBuildDate>
     <atom:link href="https://susssed.github.io/zpd-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>sukar</itunes:author>
     <itunes:subtitle>在最近发展区，每天向前多想一步</itunes:subtitle>
@@ -25,6 +25,86 @@
     <itunes:category text="Education">
       <itunes:category text="Self-Improvement" />
     </itunes:category>
+    <item>
+      <title>EP012｜越想把系统变得“清晰、标准、可管可控”，为什么有时反而亲手毁掉底层生命力？（《国家的视角》与可读性代价）</title>
+      <description>18 世纪德国财政官把杂乱原始林砍光，按方格网种满清一色云杉，第一代账本清清楚楚、税收上涨，第二三代却大片枯死。耶鲁政治学者詹姆斯·斯科特在《国家的视角》里把这叫做「可读性代价」——大组织为了从总部一眼看清全局，把维持系统活力的隐性生态当成“杂质”给削掉了。
+
+但如果只讲到这里，就容易滑向廉价的反规划浪漫主义。这期我们让“斯科特 × 哈耶克局部知识派”和“国家能力 × 强标准化派”正面交锋：
+- 为什么德国科学林业和巴西利亚（75%–80% 人口最终住在核心规划区外）双双偏离蓝图？什么是写不进总部 SOP 的「米提斯（Mētis）」？
+- 反方重锤：从 Besley &amp; Persson（2009）的财政与法律能力，到把装船成本从每吨约 5.86 美元打到 0.16 美元的集装箱革命，再到 1967–1980 年靠统一疫苗与接种规程根除天花，冷硬的标准化凭什么救活数亿人？
+- 大组织最折磨人的灰区僵局：一线喊“本地情况特殊、别照搬总部 ERP”，管理者怎么分辨这是抢救业务的真智慧，还是藏黑箱吃回扣的借口？
+
+本期金句
+- 「可读性从来不是免费拍照——为了把复杂世界压进一张报表，你总得先拿刀削掉塞不进去的肉。」
+- 「大组织真正难的不是反对标准化，而是分清哪些是集装箱角件式的刚性接口底线，哪些是必须留给现场的毛细血管。」
+
+核验参考来源
+- James C. Scott (1998), *Seeing Like a State*, Yale University Press (概念档案: https://en.wikipedia.org/wiki/Seeing_Like_a_State)
+- F. A. Hayek (1945), *The Use of Knowledge in Society*, *AER* 35(4) (FEE 开放全文: https://fee.org/articles/the-use-of-knowledge-in-society/)
+- Timothy Besley &amp; Torsten Persson (2009), *The Origins of State Capacity*, *AER* 99(4) / NBER WP 13028 (https://www.nber.org/papers/w13028)
+- World Health Organization (WHO), *Smallpox* (https://www.who.int/health-topics/smallpox)
+
+听后 3 题自测（不附答案，防剧透）
+Q1｜机制辨析：在斯科特《国家的视角》中，18 至 19 世纪德国“科学林业”单一种植云杉，第一代产量大涨、二三代却大面积衰败，最核心的底层机制是？
+A. 追求账面可读性与单一产出时，把维持土壤养分和抗虫韧性的杂树腐木当杂质清除，抽干了隐性生态。
+B. 林业官员当时缺少精密测绘工具，误把单株云杉的合理种植间距算得过密，导致林地长期采光不足。
+C. 挪威云杉属于短周期经济树种，在欧洲温带气候下天然难以跨越多代轮伐，与混交林结构关联不大。
+D. 当时王室林场未引入市场竞拍承包制，若交由大型商业公司自主经营纯云杉林，就能避免林地衰败。
+Q2｜陌生场景迁移：某连锁餐饮并购后，总部用严密 ERP 接管门店，不许店长按天气和周边活动微调备货、要求全用统一话术。半年后报表整齐，但雨雪日频频断货或报废食材。结合斯科特与哈耶克（1945）的理论，最切中要害的改法是？
+A. 继续加密巡店频次和摄像头覆盖，把门店偏离总部预测模型的误差压低，靠更严考核减少食材损耗。
+B. 撤掉中央供应链统采与统一品控规范，把食安核验、原料采购和财务核算都交给各店长自行决定。
+C. 把现有总部 ERP 升级为算法更复杂的商业预测套件，靠提高中央算力替代一线店长的现场判断。
+D. 守住食安与财务等刚性底线标准，把天气客流微调等局部情境权还给店长，并畅通一线异常反馈。
+Q3｜边界条件识别：结合 Besley 与 Persson（2009）的国家能力视角，以及集装箱、民航空管、天花根除等案例，哪类场景下强硬的自上而下标准化最明显胜过一线自由发挥？
+A. 高度依赖本地风俗、邻里人情微差和实时非标谈判的社区公共事务协调与在地化创意服务项目。
+B. 跨地域互操作接口与高危安全底座，如标准集装箱尺寸、民航空管、疫苗冷链及产权税收登记制。
+C. 商业模式和目标客群尚未验证成型、急需靠真实用户微反馈高频试错迭代的早期初创业务探索期。
+D. 一线员工明知流程脱节却因考核惩罚而不敢上报、只能靠填整齐表格应付总部的封闭式层级组织。
+作答口令：回复「EP012 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。</description>
+      <itunes:summary>18 世纪德国财政官把杂乱原始林砍光，按方格网种满清一色云杉，第一代账本清清楚楚、税收上涨，第二三代却大片枯死。耶鲁政治学者詹姆斯·斯科特在《国家的视角》里把这叫做「可读性代价」——大组织为了从总部一眼看清全局，把维持系统活力的隐性生态当成“杂质”给削掉了。
+
+但如果只讲到这里，就容易滑向廉价的反规划浪漫主义。这期我们让“斯科特 × 哈耶克局部知识派”和“国家能力 × 强标准化派”正面交锋：
+- 为什么德国科学林业和巴西利亚（75%–80% 人口最终住在核心规划区外）双双偏离蓝图？什么是写不进总部 SOP 的「米提斯（Mētis）」？
+- 反方重锤：从 Besley &amp; Persson（2009）的财政与法律能力，到把装船成本从每吨约 5.86 美元打到 0.16 美元的集装箱革命，再到 1967–1980 年靠统一疫苗与接种规程根除天花，冷硬的标准化凭什么救活数亿人？
+- 大组织最折磨人的灰区僵局：一线喊“本地情况特殊、别照搬总部 ERP”，管理者怎么分辨这是抢救业务的真智慧，还是藏黑箱吃回扣的借口？
+
+本期金句
+- 「可读性从来不是免费拍照——为了把复杂世界压进一张报表，你总得先拿刀削掉塞不进去的肉。」
+- 「大组织真正难的不是反对标准化，而是分清哪些是集装箱角件式的刚性接口底线，哪些是必须留给现场的毛细血管。」
+
+核验参考来源
+- James C. Scott (1998), *Seeing Like a State*, Yale University Press (概念档案: https://en.wikipedia.org/wiki/Seeing_Like_a_State)
+- F. A. Hayek (1945), *The Use of Knowledge in Society*, *AER* 35(4) (FEE 开放全文: https://fee.org/articles/the-use-of-knowledge-in-society/)
+- Timothy Besley &amp; Torsten Persson (2009), *The Origins of State Capacity*, *AER* 99(4) / NBER WP 13028 (https://www.nber.org/papers/w13028)
+- World Health Organization (WHO), *Smallpox* (https://www.who.int/health-topics/smallpox)
+
+听后 3 题自测（不附答案，防剧透）
+Q1｜机制辨析：在斯科特《国家的视角》中，18 至 19 世纪德国“科学林业”单一种植云杉，第一代产量大涨、二三代却大面积衰败，最核心的底层机制是？
+A. 追求账面可读性与单一产出时，把维持土壤养分和抗虫韧性的杂树腐木当杂质清除，抽干了隐性生态。
+B. 林业官员当时缺少精密测绘工具，误把单株云杉的合理种植间距算得过密，导致林地长期采光不足。
+C. 挪威云杉属于短周期经济树种，在欧洲温带气候下天然难以跨越多代轮伐，与混交林结构关联不大。
+D. 当时王室林场未引入市场竞拍承包制，若交由大型商业公司自主经营纯云杉林，就能避免林地衰败。
+Q2｜陌生场景迁移：某连锁餐饮并购后，总部用严密 ERP 接管门店，不许店长按天气和周边活动微调备货、要求全用统一话术。半年后报表整齐，但雨雪日频频断货或报废食材。结合斯科特与哈耶克（1945）的理论，最切中要害的改法是？
+A. 继续加密巡店频次和摄像头覆盖，把门店偏离总部预测模型的误差压低，靠更严考核减少食材损耗。
+B. 撤掉中央供应链统采与统一品控规范，把食安核验、原料采购和财务核算都交给各店长自行决定。
+C. 把现有总部 ERP 升级为算法更复杂的商业预测套件，靠提高中央算力替代一线店长的现场判断。
+D. 守住食安与财务等刚性底线标准，把天气客流微调等局部情境权还给店长，并畅通一线异常反馈。
+Q3｜边界条件识别：结合 Besley 与 Persson（2009）的国家能力视角，以及集装箱、民航空管、天花根除等案例，哪类场景下强硬的自上而下标准化最明显胜过一线自由发挥？
+A. 高度依赖本地风俗、邻里人情微差和实时非标谈判的社区公共事务协调与在地化创意服务项目。
+B. 跨地域互操作接口与高危安全底座，如标准集装箱尺寸、民航空管、疫苗冷链及产权税收登记制。
+C. 商业模式和目标客群尚未验证成型、急需靠真实用户微反馈高频试错迭代的早期初创业务探索期。
+D. 一线员工明知流程脱节却因考核惩罚而不敢上报、只能靠填整齐表格应付总部的封闭式层级组织。
+作答口令：回复「EP012 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。</itunes:summary>
+      <itunes:author>sukar</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>14:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>12</itunes:episode>
+      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
+      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep012/EP012.mp3" length="13671164" type="audio/mpeg" />
+      <guid isPermaLink="false">zpd-podcast-ep012</guid>
+      <pubDate>Fri, 01 Jan 2027 07:48:23 +0800</pubDate>
+    </item>
     <item>
       <title>EP011｜AI 把成本打掉 90% 后，为什么有时引爆扩招，有时却把行业连根端掉？</title>
       <description>每次聊到 AI 会不会取代工作，“杰文斯悖论”和“ATM 机没消灭银行柜员”总会被拿来当定心丸：效率越高、成本越低，需求就会暴涨、岗位反而更多。
