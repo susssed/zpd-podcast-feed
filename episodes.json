@@ -128,7 +128,8 @@
     "duration_sec": 1248,
     "size_bytes": 19967301,
     "guid": "zpd-podcast-ep009",
-    "pub_date_iso": "2026-12-31T06:25:00.146902+08:00",
-    "pub_date_rfc2822": "Thu, 31 Dec 2026 06:25:00 +0800"
+    "pub_date_iso": "2026-12-29T18:00:00+08:00",
+    "pub_date_rfc2822": "Tue, 29 Dec 2026 18:00:00 +0800",
+    "updated_at_iso": "2026-12-31T06:25:00.146902+08:00"
   }
 ]

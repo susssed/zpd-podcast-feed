@@ -5,7 +5,7 @@
     <link>https://susssed.github.io/zpd-podcast-feed/</link>
     <language>zh-cn</language>
     <description>基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:25:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:56:16 +0800</lastBuildDate>
     <atom:link href="https://susssed.github.io/zpd-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>sukar</itunes:author>
     <itunes:subtitle>在最近发展区，每天向前多想一步</itunes:subtitle>
@@ -25,90 +25,6 @@
     <itunes:category text="Education">
       <itunes:category text="Self-Improvement" />
     </itunes:category>
-    <item>
-      <title>EP009｜八期模型大串联：为什么每条都是“聪明人的好主意”，凑一起系统反而更容易炸？</title>
-      <description>过去八期，我们一口气走遍了博弈论、人因工程、决策科学、复杂网络、宏观金融、认知心理学与制度史七大领域。但这期我们不讲零散新词，而是把 EP001 到 EP008 全部摊在同一张桌上，拼出一张完整的「四层系统反噬地图」：
-
-- 为什么所有大翻车，几乎都从“假清晰”底座（解释深度错觉 + 内部视角 + 自动化掉出回路）开始？
-- 当好心人去定规则、开捷径、上榜单，为什么会连环触发逆向筛选、多任务抽干、布雷斯拥堵和明斯基稳态脆化？
-- 诺贝尔经济学奖得主奥斯特罗姆的“多中心治理”和梅多斯的“12 级系统杠杆点”，到底怎么打破非黑即白的制度死锁？
-- 耶鲁学者佩罗的《常态事故》又为什么给出最扎心的一刀：在紧耦合复杂系统里，连“多加几道安全防线”本身都会害死系统？
-- 以及最现实的一记反问：学完这八个悖论，会不会反而变成看啥都有毛病、啥都不敢改的精致犬儒？
-
-本期金句
-- 「局部优化的加总，在共享瓶颈和多周期反馈的系统里，常常等于全局灾难。」
-- 「每次系统升级，本质上都是在用一种你付得起的代价，去换掉另一种你快扛不住的旧灾难。」
-
-核验参考来源
-- Elinor Ostrom (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*, Nobel Prize Lecture
-- Donella H. Meadows (1999), *Leverage Points: Places to Intervene in a System*, The Donella Meadows Project
-- Charles Perrow (1984/1999), *Normal Accidents: Living with High-Risk Technologies*
-- Hyman P. Minsky (1992), *The Financial Instability Hypothesis*, Levy Economics Institute WP 74
-- David Dranove et al. (2003), *Is More Information Better? The Effects of "Report Cards" on Health Care Providers*, NBER WP 8697
-
-听后 3 题自测（不附答案，防剧透）
-Q1｜机制辨析：某物流科技公司连年零重大货损后，砍掉备用车队与人工复核全改 AI 排单，又设“大客户无门槛直连高管加急通道”，并按“响应秒数”末位淘汰客服。半年后加急越慢、理赔踢皮球、暴雨瘫痪。下列诊断对应最准确的是？
-A. 砍备用车队属于布雷斯悖论；无门槛加急属于金融不稳定假说；按秒数末位淘汰属于局外人视角。
-B. 砍备用车队属于熟人信用边界；加急通道拥堵属于自动化悖论；客服踢皮球属于解释深度错觉。
-C. 这三项故障全都源于高管个体经验不足，只要更换管理层并加倍奖金就能在不改结构下化解。
-D. 砍冗余与人工复核属稳态脆化及自动化掉出回路；加急吸爆节点属布雷斯悖论；单指标属多任务抽干。
-Q2｜陌生场景迁移：某跨省医疗集团因两起转诊延误，把 12 家医院的转诊审批时限从 24 小时硬压到 4 小时，且所有例外必须报总部院长视频终审。依梅多斯杠杆点与奥斯特罗姆多中心治理视角，该方案最可能的问题与替代思路是？
-A. 硬压时限属低杠杆参数微调，例外集权又造出总部瓶颈，易诱发拒收疑难转诊；应分层授权并重构信息反馈。
-B. 4 小时仍然过于宽松，应当把审批时限直接压到 30 分钟，并由董事会亲自逐笔终审以体现系统高杠杆。
-C. 任何数值指标与正式流程都会制造扭曲，集团应当取消全部转诊时限和记录，交由各科医生按现场经验处理。
-D. 只要采购一套最新 AI 审批软件替换总部院长终审，就能同时消除总部拥堵瓶颈与基层医生挑轻拒重。
-Q3｜边界条件识别：把查尔斯·佩罗（Charles Perrow）的“常态事故理论”放进前八期串联框架后，它对“不断加装安全补丁与冗余防线”划出了哪一条最反直觉的边界？
-A. 只要预算充足并叠加足够多的监控仪表与交叉审批，高危紧耦合系统的事故率就能逐步逼近于零。
-B. 在高交互复杂度加紧耦合系统里，叠放过多联锁补丁反而增加隐蔽交互，有时须主动解耦并拉宽缓冲。
-C. 常态事故理论表明现代复杂系统与自动化工具注定快速崩溃，唯有退回纯手工低耦合流程才能稳定。
-D. 只要将所有运行指标与告警日志公开透明，紧耦合系统就会自然转化为松耦合结构，不再出现连锁故障。
-作答口令：回复「EP009 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。</description>
-      <itunes:summary>过去八期，我们一口气走遍了博弈论、人因工程、决策科学、复杂网络、宏观金融、认知心理学与制度史七大领域。但这期我们不讲零散新词，而是把 EP001 到 EP008 全部摊在同一张桌上，拼出一张完整的「四层系统反噬地图」：
-
-- 为什么所有大翻车，几乎都从“假清晰”底座（解释深度错觉 + 内部视角 + 自动化掉出回路）开始？
-- 当好心人去定规则、开捷径、上榜单，为什么会连环触发逆向筛选、多任务抽干、布雷斯拥堵和明斯基稳态脆化？
-- 诺贝尔经济学奖得主奥斯特罗姆的“多中心治理”和梅多斯的“12 级系统杠杆点”，到底怎么打破非黑即白的制度死锁？
-- 耶鲁学者佩罗的《常态事故》又为什么给出最扎心的一刀：在紧耦合复杂系统里，连“多加几道安全防线”本身都会害死系统？
-- 以及最现实的一记反问：学完这八个悖论，会不会反而变成看啥都有毛病、啥都不敢改的精致犬儒？
-
-本期金句
-- 「局部优化的加总，在共享瓶颈和多周期反馈的系统里，常常等于全局灾难。」
-- 「每次系统升级，本质上都是在用一种你付得起的代价，去换掉另一种你快扛不住的旧灾难。」
-
-核验参考来源
-- Elinor Ostrom (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*, Nobel Prize Lecture
-- Donella H. Meadows (1999), *Leverage Points: Places to Intervene in a System*, The Donella Meadows Project
-- Charles Perrow (1984/1999), *Normal Accidents: Living with High-Risk Technologies*
-- Hyman P. Minsky (1992), *The Financial Instability Hypothesis*, Levy Economics Institute WP 74
-- David Dranove et al. (2003), *Is More Information Better? The Effects of "Report Cards" on Health Care Providers*, NBER WP 8697
-
-听后 3 题自测（不附答案，防剧透）
-Q1｜机制辨析：某物流科技公司连年零重大货损后，砍掉备用车队与人工复核全改 AI 排单，又设“大客户无门槛直连高管加急通道”，并按“响应秒数”末位淘汰客服。半年后加急越慢、理赔踢皮球、暴雨瘫痪。下列诊断对应最准确的是？
-A. 砍备用车队属于布雷斯悖论；无门槛加急属于金融不稳定假说；按秒数末位淘汰属于局外人视角。
-B. 砍备用车队属于熟人信用边界；加急通道拥堵属于自动化悖论；客服踢皮球属于解释深度错觉。
-C. 这三项故障全都源于高管个体经验不足，只要更换管理层并加倍奖金就能在不改结构下化解。
-D. 砍冗余与人工复核属稳态脆化及自动化掉出回路；加急吸爆节点属布雷斯悖论；单指标属多任务抽干。
-Q2｜陌生场景迁移：某跨省医疗集团因两起转诊延误，把 12 家医院的转诊审批时限从 24 小时硬压到 4 小时，且所有例外必须报总部院长视频终审。依梅多斯杠杆点与奥斯特罗姆多中心治理视角，该方案最可能的问题与替代思路是？
-A. 硬压时限属低杠杆参数微调，例外集权又造出总部瓶颈，易诱发拒收疑难转诊；应分层授权并重构信息反馈。
-B. 4 小时仍然过于宽松，应当把审批时限直接压到 30 分钟，并由董事会亲自逐笔终审以体现系统高杠杆。
-C. 任何数值指标与正式流程都会制造扭曲，集团应当取消全部转诊时限和记录，交由各科医生按现场经验处理。
-D. 只要采购一套最新 AI 审批软件替换总部院长终审，就能同时消除总部拥堵瓶颈与基层医生挑轻拒重。
-Q3｜边界条件识别：把查尔斯·佩罗（Charles Perrow）的“常态事故理论”放进前八期串联框架后，它对“不断加装安全补丁与冗余防线”划出了哪一条最反直觉的边界？
-A. 只要预算充足并叠加足够多的监控仪表与交叉审批，高危紧耦合系统的事故率就能逐步逼近于零。
-B. 在高交互复杂度加紧耦合系统里，叠放过多联锁补丁反而增加隐蔽交互，有时须主动解耦并拉宽缓冲。
-C. 常态事故理论表明现代复杂系统与自动化工具注定快速崩溃，唯有退回纯手工低耦合流程才能稳定。
-D. 只要将所有运行指标与告警日志公开透明，紧耦合系统就会自然转化为松耦合结构，不再出现连锁故障。
-作答口令：回复「EP009 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。</itunes:summary>
-      <itunes:author>sukar</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:duration>20:48</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:episode>9</itunes:episode>
-      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
-      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep009/EP009.mp3" length="19967301" type="audio/mpeg" />
-      <guid isPermaLink="false">zpd-podcast-ep009</guid>
-      <pubDate>Thu, 31 Dec 2026 06:25:00 +0800</pubDate>
-    </item>
     <item>
       <title>EP011｜AI 把成本打掉 90% 后，为什么有时引爆扩招，有时却把行业连根端掉？</title>
       <description>每次聊到 AI 会不会取代工作，“杰文斯悖论”和“ATM 机没消灭银行柜员”总会被拿来当定心丸：效率越高、成本越低，需求就会暴涨、岗位反而更多。
@@ -270,6 +186,90 @@ D. 多极储备货币格局天生消除主权信用挤兑风险，只要降低�
       <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep010/EP010.mp3" length="12275180" type="audio/mpeg" />
       <guid isPermaLink="false">zpd-podcast-ep010</guid>
       <pubDate>Wed, 30 Dec 2026 06:12:10 +0800</pubDate>
+    </item>
+    <item>
+      <title>EP009｜八期模型大串联：为什么每条都是“聪明人的好主意”，凑一起系统反而更容易炸？</title>
+      <description>过去八期，我们一口气走遍了博弈论、人因工程、决策科学、复杂网络、宏观金融、认知心理学与制度史七大领域。但这期我们不讲零散新词，而是把 EP001 到 EP008 全部摊在同一张桌上，拼出一张完整的「四层系统反噬地图」：
+
+- 为什么所有大翻车，几乎都从“假清晰”底座（解释深度错觉 + 内部视角 + 自动化掉出回路）开始？
+- 当好心人去定规则、开捷径、上榜单，为什么会连环触发逆向筛选、多任务抽干、布雷斯拥堵和明斯基稳态脆化？
+- 诺贝尔经济学奖得主奥斯特罗姆的“多中心治理”和梅多斯的“12 级系统杠杆点”，到底怎么打破非黑即白的制度死锁？
+- 耶鲁学者佩罗的《常态事故》又为什么给出最扎心的一刀：在紧耦合复杂系统里，连“多加几道安全防线”本身都会害死系统？
+- 以及最现实的一记反问：学完这八个悖论，会不会反而变成看啥都有毛病、啥都不敢改的精致犬儒？
+
+本期金句
+- 「局部优化的加总，在共享瓶颈和多周期反馈的系统里，常常等于全局灾难。」
+- 「每次系统升级，本质上都是在用一种你付得起的代价，去换掉另一种你快扛不住的旧灾难。」
+
+核验参考来源
+- Elinor Ostrom (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*, Nobel Prize Lecture
+- Donella H. Meadows (1999), *Leverage Points: Places to Intervene in a System*, The Donella Meadows Project
+- Charles Perrow (1984/1999), *Normal Accidents: Living with High-Risk Technologies*
+- Hyman P. Minsky (1992), *The Financial Instability Hypothesis*, Levy Economics Institute WP 74
+- David Dranove et al. (2003), *Is More Information Better? The Effects of "Report Cards" on Health Care Providers*, NBER WP 8697
+
+听后 3 题自测（不附答案，防剧透）
+Q1｜机制辨析：某物流科技公司连年零重大货损后，砍掉备用车队与人工复核全改 AI 排单，又设“大客户无门槛直连高管加急通道”，并按“响应秒数”末位淘汰客服。半年后加急越慢、理赔踢皮球、暴雨瘫痪。下列诊断对应最准确的是？
+A. 砍备用车队属于布雷斯悖论；无门槛加急属于金融不稳定假说；按秒数末位淘汰属于局外人视角。
+B. 砍备用车队属于熟人信用边界；加急通道拥堵属于自动化悖论；客服踢皮球属于解释深度错觉。
+C. 这三项故障全都源于高管个体经验不足，只要更换管理层并加倍奖金就能在不改结构下化解。
+D. 砍冗余与人工复核属稳态脆化及自动化掉出回路；加急吸爆节点属布雷斯悖论；单指标属多任务抽干。
+Q2｜陌生场景迁移：某跨省医疗集团因两起转诊延误，把 12 家医院的转诊审批时限从 24 小时硬压到 4 小时，且所有例外必须报总部院长视频终审。依梅多斯杠杆点与奥斯特罗姆多中心治理视角，该方案最可能的问题与替代思路是？
+A. 硬压时限属低杠杆参数微调，例外集权又造出总部瓶颈，易诱发拒收疑难转诊；应分层授权并重构信息反馈。
+B. 4 小时仍然过于宽松，应当把审批时限直接压到 30 分钟，并由董事会亲自逐笔终审以体现系统高杠杆。
+C. 任何数值指标与正式流程都会制造扭曲，集团应当取消全部转诊时限和记录，交由各科医生按现场经验处理。
+D. 只要采购一套最新 AI 审批软件替换总部院长终审，就能同时消除总部拥堵瓶颈与基层医生挑轻拒重。
+Q3｜边界条件识别：把查尔斯·佩罗（Charles Perrow）的“常态事故理论”放进前八期串联框架后，它对“不断加装安全补丁与冗余防线”划出了哪一条最反直觉的边界？
+A. 只要预算充足并叠加足够多的监控仪表与交叉审批，高危紧耦合系统的事故率就能逐步逼近于零。
+B. 在高交互复杂度加紧耦合系统里，叠放过多联锁补丁反而增加隐蔽交互，有时须主动解耦并拉宽缓冲。
+C. 常态事故理论表明现代复杂系统与自动化工具注定快速崩溃，唯有退回纯手工低耦合流程才能稳定。
+D. 只要将所有运行指标与告警日志公开透明，紧耦合系统就会自然转化为松耦合结构，不再出现连锁故障。
+作答口令：回复「EP009 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。</description>
+      <itunes:summary>过去八期，我们一口气走遍了博弈论、人因工程、决策科学、复杂网络、宏观金融、认知心理学与制度史七大领域。但这期我们不讲零散新词，而是把 EP001 到 EP008 全部摊在同一张桌上，拼出一张完整的「四层系统反噬地图」：
+
+- 为什么所有大翻车，几乎都从“假清晰”底座（解释深度错觉 + 内部视角 + 自动化掉出回路）开始？
+- 当好心人去定规则、开捷径、上榜单，为什么会连环触发逆向筛选、多任务抽干、布雷斯拥堵和明斯基稳态脆化？
+- 诺贝尔经济学奖得主奥斯特罗姆的“多中心治理”和梅多斯的“12 级系统杠杆点”，到底怎么打破非黑即白的制度死锁？
+- 耶鲁学者佩罗的《常态事故》又为什么给出最扎心的一刀：在紧耦合复杂系统里，连“多加几道安全防线”本身都会害死系统？
+- 以及最现实的一记反问：学完这八个悖论，会不会反而变成看啥都有毛病、啥都不敢改的精致犬儒？
+
+本期金句
+- 「局部优化的加总，在共享瓶颈和多周期反馈的系统里，常常等于全局灾难。」
+- 「每次系统升级，本质上都是在用一种你付得起的代价，去换掉另一种你快扛不住的旧灾难。」
+
+核验参考来源
+- Elinor Ostrom (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*, Nobel Prize Lecture
+- Donella H. Meadows (1999), *Leverage Points: Places to Intervene in a System*, The Donella Meadows Project
+- Charles Perrow (1984/1999), *Normal Accidents: Living with High-Risk Technologies*
+- Hyman P. Minsky (1992), *The Financial Instability Hypothesis*, Levy Economics Institute WP 74
+- David Dranove et al. (2003), *Is More Information Better? The Effects of "Report Cards" on Health Care Providers*, NBER WP 8697
+
+听后 3 题自测（不附答案，防剧透）
+Q1｜机制辨析：某物流科技公司连年零重大货损后，砍掉备用车队与人工复核全改 AI 排单，又设“大客户无门槛直连高管加急通道”，并按“响应秒数”末位淘汰客服。半年后加急越慢、理赔踢皮球、暴雨瘫痪。下列诊断对应最准确的是？
+A. 砍备用车队属于布雷斯悖论；无门槛加急属于金融不稳定假说；按秒数末位淘汰属于局外人视角。
+B. 砍备用车队属于熟人信用边界；加急通道拥堵属于自动化悖论；客服踢皮球属于解释深度错觉。
+C. 这三项故障全都源于高管个体经验不足，只要更换管理层并加倍奖金就能在不改结构下化解。
+D. 砍冗余与人工复核属稳态脆化及自动化掉出回路；加急吸爆节点属布雷斯悖论；单指标属多任务抽干。
+Q2｜陌生场景迁移：某跨省医疗集团因两起转诊延误，把 12 家医院的转诊审批时限从 24 小时硬压到 4 小时，且所有例外必须报总部院长视频终审。依梅多斯杠杆点与奥斯特罗姆多中心治理视角，该方案最可能的问题与替代思路是？
+A. 硬压时限属低杠杆参数微调，例外集权又造出总部瓶颈，易诱发拒收疑难转诊；应分层授权并重构信息反馈。
+B. 4 小时仍然过于宽松，应当把审批时限直接压到 30 分钟，并由董事会亲自逐笔终审以体现系统高杠杆。
+C. 任何数值指标与正式流程都会制造扭曲，集团应当取消全部转诊时限和记录，交由各科医生按现场经验处理。
+D. 只要采购一套最新 AI 审批软件替换总部院长终审，就能同时消除总部拥堵瓶颈与基层医生挑轻拒重。
+Q3｜边界条件识别：把查尔斯·佩罗（Charles Perrow）的“常态事故理论”放进前八期串联框架后，它对“不断加装安全补丁与冗余防线”划出了哪一条最反直觉的边界？
+A. 只要预算充足并叠加足够多的监控仪表与交叉审批，高危紧耦合系统的事故率就能逐步逼近于零。
+B. 在高交互复杂度加紧耦合系统里，叠放过多联锁补丁反而增加隐蔽交互，有时须主动解耦并拉宽缓冲。
+C. 常态事故理论表明现代复杂系统与自动化工具注定快速崩溃，唯有退回纯手工低耦合流程才能稳定。
+D. 只要将所有运行指标与告警日志公开透明，紧耦合系统就会自然转化为松耦合结构，不再出现连锁故障。
+作答口令：回复「EP009 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。</itunes:summary>
+      <itunes:author>sukar</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>20:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>9</itunes:episode>
+      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
+      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep009/EP009.mp3" length="19967301" type="audio/mpeg" />
+      <guid isPermaLink="false">zpd-podcast-ep009</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 +0800</pubDate>
     </item>
     <item>
       <title>EP008｜越透明的考核榜单，为什么有时反而逼出最冷血的挑客与甩锅？</title>
