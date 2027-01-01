@@ -5,7 +5,7 @@
     <link>https://susssed.github.io/zpd-podcast-feed/</link>
     <language>zh-cn</language>
     <description>基于维果茨基「最近发展区」理念的每日跨学科认知拓展双人对谈播客。用真实案例、层层反问与跨学科联想，每天拓宽一点认知边界。</description>
-    <lastBuildDate>Fri, 01 Jan 2027 07:48:23 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:15:34 +0800</lastBuildDate>
     <atom:link href="https://susssed.github.io/zpd-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>sukar</itunes:author>
     <itunes:subtitle>在最近发展区，每天向前多想一步</itunes:subtitle>
@@ -25,6 +25,86 @@
     <itunes:category text="Education">
       <itunes:category text="Self-Improvement" />
     </itunes:category>
+    <item>
+      <title>EP013｜为什么学历越高、逻辑越硬的人，面对打脸数据时有时反而更顽固？（动机性推理 vs 认知懒惰）</title>
+      <description>耶鲁法学院曾拿同一张数学四格表测了 1,111 名美国成年人：标题写“皮肤药膏疗效”时，数学越好的人算得越准；可把同一组数字换成“城市禁止隐蔽持枪令与犯罪率”后，数学最好、学历最高的那批人一旦遇上打脸自己立场的结果，答对率反而大跌，极化撕裂比普通人更严重。
+
+这期我们把认知心理学界一场著名的顶刊正面交锋搬上桌：
+- Dan Kahan 等（2017，N=1,111）与 Ziva Kunda（1990）：高逻辑和高专业素养怎么在“表面合理性约束”下，变成替既定立场筛选口径的私人辩护律师？
+- 反方重锤——Gordon Pennycook &amp; David Rand（2019 *Cognition*，两项实验共 N=3,446，*Lazy, not biased*）：分析思考得分越强的人，无论面对哪一边的新闻标题都更能识破假新闻，日常大多数人上当其实是因为“懒”，不是“偏执”。
+- 破局与现实死结——Mercier &amp; Sperber（2011 *BBS*）：人类推理原本是为了“辩论对抗”而非“独自静坐求真”演化出来的；为什么靠明星基金经理自己进修偏误课几乎无解，真正管用的是无共同面子包袱的独立红队与事前硬性止损线？
+
+本期金句
+- 「普通人遇上打脸证据只能愣住；专家遇上打脸证据，半分钟就能挑出好几处听起来体面的口径瑕疵把它判无效。」
+- 「别指望一个人在书房里战胜动机性推理——逻辑大脑是替辩论而生的，你得给它配一个真对手。」
+
+核验参考来源
+- Gordon Pennycook &amp; David G. Rand (2019), *Lazy, not biased*, *Cognition* 188, 39–50（DOI: `10.1016/j.cognition.2018.06.011`，NLM/PubMed 官方摘要 PMID 29935897）：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=29935897&amp;retmode=xml
+- Hugo Mercier &amp; Dan Sperber (2011), *Why do humans reason? Arguments for an argumentative theory*, *BBS* 34(2), 57–74（NLM/PubMed 官方摘要 PMID 21447233）：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=21447233&amp;retmode=xml
+- Ziva Kunda (1990), *The case for motivated reasoning*, *Psychological Bulletin* 108(3), 480–498（NLM/PubMed 官方摘要 PMID 2270237）：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=2270237&amp;retmode=xml
+- Dan M. Kahan, Ellen Peters, Erica Cantrell Dawson &amp; Paul Slovic (2017), *Motivated numeracy and enlightened self-government*, *Behavioural Public Policy* 1(1), 54–86（俄勒冈大学 Scholars' Bank）：https://scholarsbank.uoregon.edu/items/e034d504-ed17-4e0c-a713-ac3f85a8187a
+
+听后 3 题自测（不附答案，防剧透）
+Q1｜机制辨析：在耶鲁法学院 Dan Kahan 等（2017）的“皮肤霜 vs 禁枪令”四格表实验中，为什么数理能力最强的人群在禁枪令场景下反而表现出最大的立场极化？
+A. 政治议题触发紧张情绪，让高数理者在压力下算错基础除法，正确率整体跌至低分者以下。
+B. 二维条件比率表本身存在多解空间，只要切换统计视角，就能合法推出截然相反的政策结论。
+C. 强身份立场激活方向性目标后，高数理能力被调动去筛选口径与挑刺，替原有立场构造辩护。
+D. 皮肤霜场景只需直接比较绝对人数，而禁枪令场景刻意加大了条件比率的计算步骤与难度。
+Q2｜陌生场景迁移：某明星基金经理三年前力排众议重仓一条赛道并多次公开背书。近期行业财报连续恶化，但他每次例会都能用严密估值模型和调整口径把预警驳倒。结合 Kunda 与 Mercier &amp; Sperber 机制，最能打破这场死锁的做法是？
+A. 引入无历史面子绑定的独立红队做反向举证，并提前定死不靠口才解释的硬性回撤止损触发线。
+B. 安排这位基金经理进修行为金融课程，并要求他在每次投委会发言前先复盘常见认知偏误清单。
+C. 既然他的估值框架和过往业绩远胜年轻研究员，团队应尊重资深判断、减少短期波动时的干扰。
+D. 在投研招聘和评审流程里淡化复杂财务建模，防止高学历研究员借助专业工具替亏损仓位辩护。
+Q3｜边界条件识别：把 Pennycook 与 Rand（2019）和 Kahan 等（2017）两组实证的张力合在一起看，下列哪一项最精准地界定了两者的适用边界？
+A. Pennycook 与 Rand 证伪了身份保护机制，表明高分析能力在任何争议议题里都会稳定促成共识。
+B. 两项研究测量的其实是同一种心理现象，差异只在于前者用新闻标题作材料、后者用四格表作材料。
+C. Kahan 证明分析思考在公共和商业议题里往往弊大于利，越认真算数据越容易陷入自我强化盲区。
+D. 事实核验或错判代价直接时，动脑主要克服认知懒惰；强身份绑定且缺硬惩罚时，分析易沦为辩护。
+作答口令：回复「EP013 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。</description>
+      <itunes:summary>耶鲁法学院曾拿同一张数学四格表测了 1,111 名美国成年人：标题写“皮肤药膏疗效”时，数学越好的人算得越准；可把同一组数字换成“城市禁止隐蔽持枪令与犯罪率”后，数学最好、学历最高的那批人一旦遇上打脸自己立场的结果，答对率反而大跌，极化撕裂比普通人更严重。
+
+这期我们把认知心理学界一场著名的顶刊正面交锋搬上桌：
+- Dan Kahan 等（2017，N=1,111）与 Ziva Kunda（1990）：高逻辑和高专业素养怎么在“表面合理性约束”下，变成替既定立场筛选口径的私人辩护律师？
+- 反方重锤——Gordon Pennycook &amp; David Rand（2019 *Cognition*，两项实验共 N=3,446，*Lazy, not biased*）：分析思考得分越强的人，无论面对哪一边的新闻标题都更能识破假新闻，日常大多数人上当其实是因为“懒”，不是“偏执”。
+- 破局与现实死结——Mercier &amp; Sperber（2011 *BBS*）：人类推理原本是为了“辩论对抗”而非“独自静坐求真”演化出来的；为什么靠明星基金经理自己进修偏误课几乎无解，真正管用的是无共同面子包袱的独立红队与事前硬性止损线？
+
+本期金句
+- 「普通人遇上打脸证据只能愣住；专家遇上打脸证据，半分钟就能挑出好几处听起来体面的口径瑕疵把它判无效。」
+- 「别指望一个人在书房里战胜动机性推理——逻辑大脑是替辩论而生的，你得给它配一个真对手。」
+
+核验参考来源
+- Gordon Pennycook &amp; David G. Rand (2019), *Lazy, not biased*, *Cognition* 188, 39–50（DOI: `10.1016/j.cognition.2018.06.011`，NLM/PubMed 官方摘要 PMID 29935897）：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=29935897&amp;retmode=xml
+- Hugo Mercier &amp; Dan Sperber (2011), *Why do humans reason? Arguments for an argumentative theory*, *BBS* 34(2), 57–74（NLM/PubMed 官方摘要 PMID 21447233）：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=21447233&amp;retmode=xml
+- Ziva Kunda (1990), *The case for motivated reasoning*, *Psychological Bulletin* 108(3), 480–498（NLM/PubMed 官方摘要 PMID 2270237）：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;id=2270237&amp;retmode=xml
+- Dan M. Kahan, Ellen Peters, Erica Cantrell Dawson &amp; Paul Slovic (2017), *Motivated numeracy and enlightened self-government*, *Behavioural Public Policy* 1(1), 54–86（俄勒冈大学 Scholars' Bank）：https://scholarsbank.uoregon.edu/items/e034d504-ed17-4e0c-a713-ac3f85a8187a
+
+听后 3 题自测（不附答案，防剧透）
+Q1｜机制辨析：在耶鲁法学院 Dan Kahan 等（2017）的“皮肤霜 vs 禁枪令”四格表实验中，为什么数理能力最强的人群在禁枪令场景下反而表现出最大的立场极化？
+A. 政治议题触发紧张情绪，让高数理者在压力下算错基础除法，正确率整体跌至低分者以下。
+B. 二维条件比率表本身存在多解空间，只要切换统计视角，就能合法推出截然相反的政策结论。
+C. 强身份立场激活方向性目标后，高数理能力被调动去筛选口径与挑刺，替原有立场构造辩护。
+D. 皮肤霜场景只需直接比较绝对人数，而禁枪令场景刻意加大了条件比率的计算步骤与难度。
+Q2｜陌生场景迁移：某明星基金经理三年前力排众议重仓一条赛道并多次公开背书。近期行业财报连续恶化，但他每次例会都能用严密估值模型和调整口径把预警驳倒。结合 Kunda 与 Mercier &amp; Sperber 机制，最能打破这场死锁的做法是？
+A. 引入无历史面子绑定的独立红队做反向举证，并提前定死不靠口才解释的硬性回撤止损触发线。
+B. 安排这位基金经理进修行为金融课程，并要求他在每次投委会发言前先复盘常见认知偏误清单。
+C. 既然他的估值框架和过往业绩远胜年轻研究员，团队应尊重资深判断、减少短期波动时的干扰。
+D. 在投研招聘和评审流程里淡化复杂财务建模，防止高学历研究员借助专业工具替亏损仓位辩护。
+Q3｜边界条件识别：把 Pennycook 与 Rand（2019）和 Kahan 等（2017）两组实证的张力合在一起看，下列哪一项最精准地界定了两者的适用边界？
+A. Pennycook 与 Rand 证伪了身份保护机制，表明高分析能力在任何争议议题里都会稳定促成共识。
+B. 两项研究测量的其实是同一种心理现象，差异只在于前者用新闻标题作材料、后者用四格表作材料。
+C. Kahan 证明分析思考在公共和商业议题里往往弊大于利，越认真算数据越容易陷入自我强化盲区。
+D. 事实核验或错判代价直接时，动脑主要克服认知懒惰；强身份绑定且缺硬惩罚时，分析易沦为辩护。
+作答口令：回复「EP013 答案：A B C」（可选附 1–3 把握度，如 A3 B2 C1）。</itunes:summary>
+      <itunes:author>sukar</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>15:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>13</itunes:episode>
+      <itunes:image href="https://susssed.github.io/zpd-podcast-feed/cover.jpg" />
+      <enclosure url="https://github.com/susssed/zpd-podcast-feed/releases/download/ep013/EP013.mp3" length="14772486" type="audio/mpeg" />
+      <guid isPermaLink="false">zpd-podcast-ep013</guid>
+      <pubDate>Sat, 02 Jan 2027 06:15:34 +0800</pubDate>
+    </item>
     <item>
       <title>EP012｜越想把系统变得“清晰、标准、可管可控”，为什么有时反而亲手毁掉底层生命力？（《国家的视角》与可读性代价）</title>
       <description>18 世纪德国财政官把杂乱原始林砍光，按方格网种满清一色云杉，第一代账本清清楚楚、税收上涨，第二三代却大片枯死。耶鲁政治学者詹姆斯·斯科特在《国家的视角》里把这叫做「可读性代价」——大组织为了从总部一眼看清全局，把维持系统活力的隐性生态当成“杂质”给削掉了。
